@@ -119,7 +119,9 @@ class FossUpdateChecker @Inject constructor(
     }
 
     override suspend fun isCheckSupported(): Boolean {
-        return true
+        // This fork is distributed as a manually installed APK; there is no update channel to
+        // point users at, so the update check UI stays hidden.
+        return false
     }
 
     data class Update(
@@ -131,8 +133,8 @@ class FossUpdateChecker @Inject constructor(
 
     companion object {
         private val UPDATE_CHECK_INTERVAL = Duration.ofHours(6)
-        private const val OWNER = "d4rken-org"
-        private const val REPO = "sdmaid-se"
+        private const val OWNER = "Obrix-rgb"
+        private const val REPO = "obrix-cleaner"
         private val FDROIDS = setOf(
             "org.fdroid.fdroid",
             "com.machiav3lli.fdroid",

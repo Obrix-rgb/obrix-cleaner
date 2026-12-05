@@ -96,7 +96,7 @@ internal fun VersusSetupScreen(
                             modifier = Modifier.size(104.dp),
                         )
                         Image(
-                            painter = painterResource(UiR.drawable.splash_mascot),
+                            painter = painterResource(UiR.drawable.obrix_mascot),
                             contentDescription = null,
                             modifier = Modifier.size(128.dp),
                         )

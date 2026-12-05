@@ -108,7 +108,7 @@ internal fun OnboardingPrivacyScreen(
                     Spacer(modifier = Modifier.height(32.dp))
 
                     Image(
-                        painter = painterResource(UiR.drawable.splash_mascot),
+                        painter = painterResource(UiR.drawable.obrix_mascot),
                         contentDescription = null,
                         modifier = Modifier.size(128.dp),
                     )

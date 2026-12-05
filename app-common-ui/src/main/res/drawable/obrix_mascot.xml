@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="132dp"
+    android:viewportWidth="108"
+    android:viewportHeight="132">
+    <!-- Obrix Cleaner mascot: a friendly rounded caretaker holding a sparkle -->
+    <path
+        android:fillColor="#FF312E81"
+        android:pathData="M54,16 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <path
+        android:fillColor="#FFB4B9FF"
+        android:pathData="M54,84 C34,84 20,92 16,108 C14,116 18,122 26,122 L82,122 C90,122 94,116 92,108 C88,92 74,84 54,84 Z" />
+    <path
+        android:fillColor="#FF6366F1"
+        android:pathData="M54,88 C38,88 26,95 22,108 L86,108 C82,95 70,88 54,88 Z" />
+    <!-- eyes -->
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M44,26 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M64,26 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:strokeColor="#FF0F172A"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M44,40 Q54,50 64,40" />
+    <!-- sparkle in hand -->
+    <path
+        android:fillColor="#FF22D3EE"
+        android:pathData="M88,52 L91,61 L100,64 L91,67 L88,76 L85,67 L76,64 L85,61 Z" />
+    <path
+        android:fillColor="#FF4F46E5"
+        android:pathData="M22,58 L24.5,65 L31.5,67.5 L24.5,70 L22,77 L19.5,70 L12.5,67.5 L19.5,65 Z" />
+</vector>
