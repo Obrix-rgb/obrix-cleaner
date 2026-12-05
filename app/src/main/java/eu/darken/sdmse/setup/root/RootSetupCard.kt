@@ -54,7 +54,7 @@ internal fun RootSetupCard(
                 .padding(horizontal = 16.dp),
         )
         if (item.state.useRoot == true) {
-            // SD Maid asked for root and didn't get it, which is worth explaining and retrying.
+            // Obrix Cleaner asked for root and didn't get it, which is worth explaining and retrying.
             // Whether a known root manager is installed only picks the wording: hidden or built-in
             // root shows up as no manager at all.
             // Result.isComplete deliberately stays as it is: treating "opted into root that does not

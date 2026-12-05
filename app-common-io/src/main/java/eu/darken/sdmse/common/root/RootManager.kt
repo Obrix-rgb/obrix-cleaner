@@ -91,7 +91,7 @@ class RootManager @Inject constructor(
     internal val currentGeneration: Int get() = refreshTrigger.value
 
     /**
-     * Did the user consent to SD Maid using root and is root available?
+     * Did the user consent to Obrix Cleaner using root and is root available?
      */
     // StateFlow, so equal values are conflated: a retry that changes nothing does not ripple
     // downstream. [accessState] does re-emit, so the setup card can show the probe running.

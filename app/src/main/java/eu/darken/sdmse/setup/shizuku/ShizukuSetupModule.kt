@@ -287,9 +287,9 @@ class ShizukuSetupModule @Inject constructor(
         val blockedManager: Pkg.Id? = null,
         /** Same as [managerLabel], for [blockedManager]. */
         val blockedManagerLabel: String? = null,
-        /** The manager's server is too old to talk to this version of SD Maid. */
+        /** The manager's server is too old to talk to this version of Obrix Cleaner. */
         val managerTooOld: Boolean = false,
-        /** This version of SD Maid is too old to talk to the manager's server. */
+        /** This version of Obrix Cleaner is too old to talk to the manager's server. */
         val sdMaidTooOld: Boolean = false,
     ) : SetupModule.State.Current {
 

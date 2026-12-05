@@ -261,7 +261,7 @@ internal fun UpgradeScreen(
     val ownedState = loaded?.takeIf { it.ownership.ownsAnything }
 
     UpgradeScreenScaffold(
-        // Grace users are still Pro: they get the bare status title — "Get SD Maid SE Pro" on the
+        // Grace users are still Pro: they get the bare status title — "Get Obrix Cleaner Pro" on the
         // status screen would contradict the rest of the app, which behaves upgraded. Acquisition
         // wraps that same brand in the pitch sentence. Either way the postfix is highlighted like
         // the dashboard title does it.

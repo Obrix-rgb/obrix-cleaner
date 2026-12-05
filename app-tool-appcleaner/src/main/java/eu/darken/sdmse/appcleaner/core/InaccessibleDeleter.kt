@@ -335,7 +335,7 @@ class InaccessibleDeleter @Inject constructor(
         baselines: Map<InstallId, Long>,
     ): Map<InstallId, Long> {
         log(TAG) { "Observing freed bytes for ${targets.size} targets" }
-        // The automation stage is over by now and SD Maid is back in the foreground, so leaving the
+        // The automation stage is over by now and Obrix Cleaner is back in the foreground, so leaving the
         // "preparing automation" label up would describe a step that already finished.
         updateProgressPrimary(eu.darken.sdmse.appcleaner.R.string.appcleaner_progress_checking_freed_space)
         updateProgressSecondary(CaString.EMPTY)
@@ -688,7 +688,7 @@ class InaccessibleDeleter @Inject constructor(
          */
         val freedBytes: Map<InstallId, Long> = emptyMap(),
         /**
-         * Targets the accessibility stage never touched because SD Maid has no consent to use the
+         * Targets the accessibility stage never touched because Obrix Cleaner has no consent to use the
          * service. Disjoint from [succesful] and [failed]: an app the ADB stage already failed on
          * has a real per-app error and must keep it.
          */

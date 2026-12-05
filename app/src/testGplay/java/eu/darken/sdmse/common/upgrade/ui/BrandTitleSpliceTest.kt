@@ -16,9 +16,9 @@ class BrandTitleSpliceTest : BaseTest() {
 
     private val brandColor = Color.Red
 
-    // "SD Maid SE Pro" with the postfix (11..14) colored, like upgradeScreenTitle(upgraded = true).
+    // "Obrix Cleaner Pro" with the postfix (11..14) colored, like upgradeScreenTitle(upgraded = true).
     private val brand: AnnotatedString = buildAnnotatedString {
-        append("SD Maid SE ")
+        append("Obrix Cleaner ")
         pushStyle(SpanStyle(color = brandColor))
         append("Pro")
         pop()
@@ -28,7 +28,7 @@ class BrandTitleSpliceTest : BaseTest() {
     fun `marker in the middle shifts the styled postfix by the prefix`() {
         val result = spliceBrandTitle("Get $BRAND_TITLE_MARKER", brand)
 
-        result.text shouldBe "Get SD Maid SE Pro"
+        result.text shouldBe "Get Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().item.color shouldBe brandColor
         result.spanStyles.single().start shouldBe 15
@@ -40,7 +40,7 @@ class BrandTitleSpliceTest : BaseTest() {
     fun `marker at the start keeps the postfix offsets inside the brand`() {
         val result = spliceBrandTitle("$BRAND_TITLE_MARKER holen", brand)
 
-        result.text shouldBe "SD Maid SE Pro holen"
+        result.text shouldBe "Obrix Cleaner Pro holen"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 11
         result.spanStyles.single().end shouldBe 14
@@ -51,7 +51,7 @@ class BrandTitleSpliceTest : BaseTest() {
     fun `a duplicated marker renders the brand twice`() {
         val result = spliceBrandTitle("$BRAND_TITLE_MARKER und $BRAND_TITLE_MARKER", brand)
 
-        result.text shouldBe "SD Maid SE Pro und SD Maid SE Pro"
+        result.text shouldBe "Obrix Cleaner Pro und Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 2
         result.spanStyles[0].start shouldBe 11
         result.spanStyles[0].end shouldBe 14
@@ -64,7 +64,7 @@ class BrandTitleSpliceTest : BaseTest() {
     fun `a translation that lost the placeholder still shows the brand`() {
         val result = spliceBrandTitle("Get Pro", brand)
 
-        result.text shouldBe "Get Pro SD Maid SE Pro"
+        result.text shouldBe "Get Pro Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().item.color shouldBe brandColor
         result.spanStyles.single().start shouldBe 19

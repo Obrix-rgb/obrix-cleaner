@@ -353,7 +353,7 @@ private fun GuidedTourHostPreviewCenterless() {
                         targetId = null,
                         title = "Dashboard".toCaString(),
                         body = (
-                            "This is the dashboard, your home for all of SD Maid's tools. " +
+                            "This is the dashboard, your home for all of Obrix Cleaner's tools. " +
                                 "Each card is a tool — open one to use it."
                             ).toCaString(),
                     ),

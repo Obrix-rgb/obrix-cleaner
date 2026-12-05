@@ -173,7 +173,7 @@ private fun SettingsBaseItemPreview() {
                 title = "Wykrywanie systemu operacyjnego",
                 value = "Automatyczne (domyślnie)",
                 subtitle = "Automatyzacja oparta na usłudze ułatwień dostępu może się nie powieść, " +
-                    "jeśli SD Maid nie wykryje poprawnie systemu operacyjnego.",
+                    "jeśli Obrix Cleaner nie wykryje poprawnie systemu operacyjnego.",
                 onClick = {},
                 icon = Icons.TwoTone.Settings,
             )

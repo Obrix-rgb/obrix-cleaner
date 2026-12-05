@@ -40,7 +40,7 @@ abstract class BaseAppFlowTest : BaseUITest() {
 
     /**
      * Runs as the shell uid. Revoking a runtime permission or `MANAGE_EXTERNAL_STORAGE` kills the app process,
-     * and with it this test. A default `UiAutomation` connection would suppress SD Maid's accessibility service.
+     * and with it this test. A default `UiAutomation` connection would suppress Obrix Cleaner's accessibility service.
      */
     protected fun shell(command: String): String {
         val pfd = InstrumentationRegistry.getInstrumentation()
@@ -59,7 +59,7 @@ abstract class BaseAppFlowTest : BaseUITest() {
 
     /**
      * A launcher or System UI ANR dialog hides every other window from UI Automator, and can stay after the process
-     * recovers. Closing it kills and restarts that process. An ANR in any other process, SD Maid included, is left
+     * recovers. Closing it kills and restarts that process. An ANR in any other process, Obrix Cleaner included, is left
      * on screen to fail the test. Counterpart: SdmApp.closeSystemAnrDialog in app-e2e.
      */
     private fun closeSystemAnrDialog(): Boolean {

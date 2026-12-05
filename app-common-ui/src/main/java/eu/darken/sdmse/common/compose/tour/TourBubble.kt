@@ -666,7 +666,7 @@ private val previewStep = TourStep(
     stepId = "preview",
     title = "Setup".toCaString(),
     body = (
-        "Setup determines what SD Maid can do, based on permissions, " +
+        "Setup determines what Obrix Cleaner can do, based on permissions, " +
             "device behavior, and Android restrictions."
         ).toCaString(),
 )

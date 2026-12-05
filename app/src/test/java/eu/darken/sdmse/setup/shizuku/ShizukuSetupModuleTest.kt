@@ -653,7 +653,7 @@ class ShizukuSetupModuleTest : BaseTest() {
         runBlocking { collector.cancelAndJoin() }
     }
 
-    @Test fun `an incompatible manager that is too new for SD Maid is reported`() {
+    @Test fun `an incompatible manager that is too new for Obrix Cleaner is reported`() {
         coEvery { shizukuManager.availability() } returns AdbAvailability.Incompatible(
             backend = AdbBackend.SHIZUKU,
             packageName = shizukuPkg.name,

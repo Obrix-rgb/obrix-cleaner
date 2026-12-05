@@ -177,9 +177,9 @@ class ConfigBackupManager @Inject constructor(
         val envelope = try {
             json.decodeFromString<BackupEnvelope>(raw)
         } catch (e: SerializationException) {
-            throw InvalidBackupException("Not a valid SD Maid backup", e)
+            throw InvalidBackupException("Not a valid Obrix Cleaner backup", e)
         } catch (e: IllegalArgumentException) {
-            throw InvalidBackupException("Not a valid SD Maid backup", e)
+            throw InvalidBackupException("Not a valid Obrix Cleaner backup", e)
         }
         if (envelope.version > BackupEnvelope.VERSION) throw UnsupportedBackupVersionException(envelope.version)
         return envelope

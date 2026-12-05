@@ -9,7 +9,7 @@ import eu.darken.sdmse.common.files.APathLookup
 import kotlinx.parcelize.Parcelize
 import java.time.Instant
 
-/** What a previous SD Maid compression run did to this file, if anything. */
+/** What a previous Obrix Cleaner compression run did to this file, if anything. */
 enum class PriorCompression {
     COMPRESSED,
     NO_SAVINGS,

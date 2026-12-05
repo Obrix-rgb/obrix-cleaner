@@ -17,7 +17,7 @@ sealed interface ShizukuServiceState {
 
     /**
      * Shizuku says we do not have permission. [permanently]: the manager refuses further requests
-     * without prompting, so only allowing SD Maid inside the manager app helps.
+     * without prompting, so only allowing Obrix Cleaner inside the manager app helps.
      */
     data class PermissionDenied(val permanently: Boolean) : ShizukuServiceState
 

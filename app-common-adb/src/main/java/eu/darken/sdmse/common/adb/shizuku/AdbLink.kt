@@ -11,7 +11,7 @@ import kotlinx.coroutines.flow.map
 
 /**
  * [DENIED_PERMANENTLY]: the manager refuses further requests without prompting. The user can still
- * allow SD Maid inside the manager app.
+ * allow Obrix Cleaner inside the manager app.
  */
 enum class AdbPermission {
     GRANTED,

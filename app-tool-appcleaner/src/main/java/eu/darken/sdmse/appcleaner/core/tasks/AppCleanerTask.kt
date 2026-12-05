@@ -14,7 +14,7 @@ sealed interface AppCleanerTask : SDMTool.Task {
         SCREEN_UNAVAILABLE,
         ERROR,
 
-        /** SD Maid may not use the accessibility service, so the caches only it can reach were left alone. */
+        /** Obrix Cleaner may not use the accessibility service, so the caches only it can reach were left alone. */
         AUTOMATION_NO_CONSENT,
     }
 }

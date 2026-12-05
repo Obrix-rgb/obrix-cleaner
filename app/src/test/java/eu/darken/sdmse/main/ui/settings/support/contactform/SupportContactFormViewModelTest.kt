@@ -147,7 +147,7 @@ class SupportContactFormViewModelTest : BaseTest() {
     @Test
     fun `countWords counts runs of other letters and digits inside unspaced tokens once`() {
         SupportContactFormViewModel.countWords("版本123有问题") shouldBe 6
-        SupportContactFormViewModel.countWords("SD Maid的AppCleaner很好用") shouldBe 7
+        SupportContactFormViewModel.countWords("Obrix Cleaner的AppCleaner很好用") shouldBe 7
     }
 
     @Test

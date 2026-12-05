@@ -18,7 +18,7 @@ class TitleTemplateSpliceTest : BaseTest() {
 
     private val qualifierColor = Color.Red
 
-    private val name = AnnotatedString("SD Maid SE")
+    private val name = AnnotatedString("Obrix Cleaner")
 
     private val qualifier: AnnotatedString = buildAnnotatedString {
         pushStyle(SpanStyle(color = qualifierColor))
@@ -34,7 +34,7 @@ class TitleTemplateSpliceTest : BaseTest() {
     fun `the default order highlights the trailing qualifier`() {
         val result = spliceTitleTemplate(template("%1\$s %2\$s"), name, qualifier)
 
-        result.text shouldBe "SD Maid SE Pro"
+        result.text shouldBe "Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().item.color shouldBe qualifierColor
         result.spanStyles.single().start shouldBe 11
@@ -46,7 +46,7 @@ class TitleTemplateSpliceTest : BaseTest() {
     fun `a reordered template highlights the leading qualifier`() {
         val result = spliceTitleTemplate(template("%2\$s %1\$s"), name, qualifier)
 
-        result.text shouldBe "Pro SD Maid SE"
+        result.text shouldBe "Pro Obrix Cleaner"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 0
         result.spanStyles.single().end shouldBe 3
@@ -57,7 +57,7 @@ class TitleTemplateSpliceTest : BaseTest() {
     fun `a custom separator shifts the qualifier without entering the span`() {
         val result = spliceTitleTemplate(template("%1\$s – %2\$s"), name, qualifier)
 
-        result.text shouldBe "SD Maid SE – Pro"
+        result.text shouldBe "Obrix Cleaner – Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 13
         result.spanStyles.single().end shouldBe 16
@@ -87,7 +87,7 @@ class TitleTemplateSpliceTest : BaseTest() {
     fun `a supplementary character before the slots shifts the span by two`() {
         val result = spliceTitleTemplate(template("🧹 %1\$s %2\$s"), name, qualifier)
 
-        result.text shouldBe "🧹 SD Maid SE Pro"
+        result.text shouldBe "🧹 Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 14
         result.spanStyles.single().end shouldBe 17
@@ -102,7 +102,7 @@ class TitleTemplateSpliceTest : BaseTest() {
             qualifier,
         )
 
-        result.text shouldBe "SD Maid SE Pro"
+        result.text shouldBe "Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 11
         result.spanStyles.single().end shouldBe 14
@@ -116,7 +116,7 @@ class TitleTemplateSpliceTest : BaseTest() {
             qualifier,
         )
 
-        result.text shouldBe "SD Maid SE Pro"
+        result.text shouldBe "Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 11
         result.spanStyles.single().end shouldBe 14
@@ -126,7 +126,7 @@ class TitleTemplateSpliceTest : BaseTest() {
     fun `a missing name marker falls back rather than rendering the qualifier alone`() {
         val result = spliceTitleTemplate("Get $BRAND_QUALIFIER_MARKER", name, qualifier)
 
-        result.text shouldBe "SD Maid SE Pro"
+        result.text shouldBe "Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 11
         result.spanStyles.single().end shouldBe 14
@@ -136,7 +136,7 @@ class TitleTemplateSpliceTest : BaseTest() {
     fun `a missing qualifier marker falls back rather than dropping the tier`() {
         val result = spliceTitleTemplate("Get $BRAND_TITLE_MARKER", name, qualifier)
 
-        result.text shouldBe "SD Maid SE Pro"
+        result.text shouldBe "Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().start shouldBe 11
         result.spanStyles.single().end shouldBe 14
@@ -144,9 +144,9 @@ class TitleTemplateSpliceTest : BaseTest() {
 
     @Test
     fun `a template with neither marker falls back to the complete default title`() {
-        val result = spliceTitleTemplate("SD Maid SE Pro", name, qualifier)
+        val result = spliceTitleTemplate("Obrix Cleaner Pro", name, qualifier)
 
-        result.text shouldBe "SD Maid SE Pro"
+        result.text shouldBe "Obrix Cleaner Pro"
         result.spanStyles.size shouldBe 1
         result.spanStyles.single().item.color shouldBe qualifierColor
         result.spanStyles.single().start shouldBe 11

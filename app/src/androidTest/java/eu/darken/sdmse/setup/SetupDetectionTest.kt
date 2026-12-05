@@ -154,7 +154,7 @@ class SetupDetectionTest : BaseAppFlowTest() {
         else -> shell("settings put secure ${Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES} ${services.joinToString(":")}")
     }
 
-    // A bound service dumps by label only, e.g. `Service[label=SD Maid SE, feedbackType[], …]`. Ours has no label of
+    // A bound service dumps by label only, e.g. `Service[label=Obrix Cleaner, feedbackType[], …]`. Ours has no label of
     // its own, so it shows the app label.
     private fun isAccessibilityServiceBound(): Boolean {
         val label = context.applicationInfo.loadLabel(context.packageManager)

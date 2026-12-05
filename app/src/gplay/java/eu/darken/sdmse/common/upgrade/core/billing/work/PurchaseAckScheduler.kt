@@ -66,7 +66,7 @@ class PurchaseAckScheduler @Inject constructor(
     )
 
     // Covers what no in-process trigger can: a purchase made outside the app (Play Store
-    // resubscribe) whose 3-day ack deadline can pass without the user ever opening SD Maid.
+    // resubscribe) whose 3-day ack deadline can pass without the user ever opening Obrix Cleaner.
     suspend fun armPeriodicSweep() {
         val request = PeriodicWorkRequestBuilder<PurchaseAckWorker>(PERIODIC_INTERVAL_HOURS, TimeUnit.HOURS).apply {
             setConstraints(

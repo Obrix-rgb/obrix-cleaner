@@ -64,7 +64,7 @@ class ArchiveSupport @Inject constructor(
 
     /**
      * Whether Android can archive [installed] and its installer can restore it later.
-     * Apps in SD Maid's own user go through `PackageManager.isAppArchivable`, which also requires the installer to
+     * Apps in Obrix Cleaner's own user go through `PackageManager.isAppArchivable`, which also requires the installer to
      * have an unarchive receiver. Apps in other users must be in the set [archivablePackages] returns for their
      * user, see [getArchivablePackages].
      */

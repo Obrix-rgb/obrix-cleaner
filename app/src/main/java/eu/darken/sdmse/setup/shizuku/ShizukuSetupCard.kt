@@ -97,7 +97,7 @@ internal fun ShizukuSetupCard(
             // incompatible manager: retrying can't help there, updating one side does.
             val failed = item.state.isInstalled && !incompatible && item.state.serviceState.isTerminalFailure
             // Offered whenever there is an app to open, connected or not: the card names the manager
-            // SD Maid bound to, and the way to check on it is the same question in every state.
+            // Obrix Cleaner bound to, and the way to check on it is the same question in every state.
             val canOpen = item.state.isInstalled
             // What the installed app calls itself, so a renamed fork isn't addressed as "Shizuku".
             val managerName = item.state.managerLabel ?: item.state.backend.label
@@ -300,7 +300,7 @@ internal fun ShizukuSetupCard(
 }
 
 /**
- * Opens the manager SD Maid is bound to, shown as that app's own icon and name.
+ * Opens the manager Obrix Cleaner is bound to, shown as that app's own icon and name.
  *
  * The visible label is only the name, so the button reads the same as the app the user will land
  * in. "Open <name>" survives as the content description, which is what a screen reader needs and

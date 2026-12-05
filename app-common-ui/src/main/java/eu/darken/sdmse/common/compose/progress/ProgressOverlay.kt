@@ -355,7 +355,7 @@ private fun ProgressOverlayExtraSample(appName: String) {
 @Preview2
 @Composable
 private fun ProgressOverlayExtraPreview() {
-    ProgressOverlayExtraSample(appName = "SD Maid")
+    ProgressOverlayExtraSample(appName = "Obrix Cleaner")
 }
 
 @Preview2
@@ -369,13 +369,13 @@ private fun ProgressOverlayExtraLongLabelPreview() {
 @Preview(showBackground = true, fontScale = 0.85f)
 @Composable
 private fun ProgressOverlayExtraSmallFontPreview() {
-    ProgressOverlayExtraSample(appName = "SD Maid")
+    ProgressOverlayExtraSample(appName = "Obrix Cleaner")
 }
 
 @Preview(showBackground = true, fontScale = 1.3f)
 @Composable
 private fun ProgressOverlayExtraLargeFontPreview() {
-    ProgressOverlayExtraSample(appName = "SD Maid")
+    ProgressOverlayExtraSample(appName = "Obrix Cleaner")
 }
 
 @Preview(showBackground = true, heightDp = 200)

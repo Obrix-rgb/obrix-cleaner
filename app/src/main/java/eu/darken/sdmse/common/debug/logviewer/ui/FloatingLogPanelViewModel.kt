@@ -222,7 +222,7 @@ class FloatingLogPanelViewModel @Inject constructor(
     companion object {
         private val TAG = logTag("LogView", "Floating", "ViewModel")
         private const val SNAPSHOT_THROTTLE_MS = 250L
-        private const val CLIP_LABEL = "SD Maid SE log"
+        private const val CLIP_LABEL = "Obrix Cleaner log"
 
         internal fun createShareIntent(uri: Uri, fileName: String): Intent = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"

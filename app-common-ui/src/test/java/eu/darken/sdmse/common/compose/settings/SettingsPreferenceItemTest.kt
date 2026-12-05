@@ -336,7 +336,7 @@ class SettingsPreferenceItemTest : BaseComposeRobolectricTest() {
         private const val TITLE = "Wykrywanie systemu operacyjnego"
         private const val VALUE = "Automatyczne (domyślnie)"
         private const val SUBTITLE = "Automatyzacja oparta na usłudze ułatwień dostępu może się nie " +
-            "powieść, jeśli SD Maid nie wykryje poprawnie systemu operacyjnego."
+            "powieść, jeśli Obrix Cleaner nie wykryje poprawnie systemu operacyjnego."
         private const val BADGE_LABEL = "Ulepszenie do wersji Pro"
     }
 }

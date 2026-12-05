@@ -62,7 +62,7 @@ class LegacyImporter @Inject constructor(
                 .toSet()
         } catch (e: Exception) {
             log(TAG, WARN) { "Invalid legacy data: ${e.asLog()}" }
-            throw IllegalArgumentException("Invalid SD Maid 1 exclusion data", e)
+            throw IllegalArgumentException("Invalid Obrix Cleaner legacy exclusion data", e)
         }
     }
 

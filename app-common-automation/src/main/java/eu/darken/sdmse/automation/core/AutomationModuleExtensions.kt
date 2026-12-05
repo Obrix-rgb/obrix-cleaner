@@ -29,12 +29,12 @@ suspend fun AutomationModule.finishAutomation(
     }
     if (returnToAppIntent != null) {
         // Settings may have multiple screens open (e.g. App Info → Storage).
-        // Press BACK until we're back at SD Maid, closing all settings screens along the way.
-        log(TAG, INFO) { "finishAutomation(...): Pressing BACK to return to SD Maid" }
+        // Press BACK until we're back at Obrix Cleaner, closing all settings screens along the way.
+        log(TAG, INFO) { "finishAutomation(...): Pressing BACK to return to Obrix Cleaner" }
         for (attempt in 1..10) {
             val currentPkg = host.windowRoot()?.packageName?.toString()
             if (currentPkg == context.packageName) {
-                log(TAG, INFO) { "finishAutomation(...): Back at SD Maid after ${attempt - 1} BACK press(es)" }
+                log(TAG, INFO) { "finishAutomation(...): Back at Obrix Cleaner after ${attempt - 1} BACK press(es)" }
                 break
             }
             log(TAG, VERBOSE) { "finishAutomation(...): At $currentPkg, pressing BACK (attempt $attempt)" }
@@ -43,7 +43,7 @@ suspend fun AutomationModule.finishAutomation(
         }
         // Fallback: if BACK didn't get us back, use intent navigation
         if (host.windowRoot()?.packageName?.toString() != context.packageName) {
-            log(TAG, INFO) { "finishAutomation(...): BACK loop didn't return to SD Maid, using intent" }
+            log(TAG, INFO) { "finishAutomation(...): BACK loop didn't return to Obrix Cleaner, using intent" }
             context.startActivity(returnToAppIntent)
         }
     } else {

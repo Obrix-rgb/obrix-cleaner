@@ -54,7 +54,7 @@ val LocalFocusHighlightController = staticCompositionLocalOf<FocusHighlightContr
  * keyboard, or a TV.
  *
  * `InputMode.Keyboard` alone is NOT enough to conclude the user is on a remote. Compose mirrors the
- * platform's touch-mode flag, which any navigation key event clears *display-wide* — and SD Maid's
+ * platform's touch-mode flag, which any navigation key event clears *display-wide* — and Obrix Cleaner's
  * own AppCleaner injects DPAD_DOWN/RIGHT/CENTER to clear caches on Android 16+ Pixels, where
  * Settings hides the "Clear cache" button from the accessibility service. The app therefore knocked
  * itself out of touch mode and drew a remote-control ring for a touch-only phone user, which stayed

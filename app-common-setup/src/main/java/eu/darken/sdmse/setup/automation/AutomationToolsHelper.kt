@@ -36,7 +36,7 @@ fun Context.mightBeRestrictedDueToSideload(): Boolean {
 /**
  * Android 17+ "Advanced Protection" blocks any app that is not a dedicated accessibility tool from
  * binding an accessibility service (DISALLOW_NON_TOOL_ACCESSIBILITY_SERVICES, enforced by
- * AccessibilityManagerService). SD Maid is a cleaner, not an accessibility tool, so while Advanced
+ * AccessibilityManagerService). Obrix Cleaner is a cleaner, not an accessibility tool, so while Advanced
  * Protection is active our accessibility service can never be enabled - the bind is rejected, not
  * just the Settings toggle, so even a root/ADB (Shizuku) secure-settings write does not help.
  */

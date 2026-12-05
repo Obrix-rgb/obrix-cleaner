@@ -100,7 +100,7 @@ internal object UpgradeScreenTags {
 //
 // The two flags are deliberately separate. `includeQualifier` decides whether the tier word is part
 // of the title at all (the dashboard drops it while free); `highlightQualifier` only decides whether
-// it is colored. The FOSS status-free view needs "SD Maid SE FOSS" in plain text, so it passes
+// it is colored. The FOSS status-free view needs "Obrix Cleaner FOSS" in plain text, so it passes
 // (true, false) — collapsing these into one flag would silently drop FOSS from that screen.
 @Composable
 internal fun brandTitle(includeQualifier: Boolean, highlightQualifier: Boolean): AnnotatedString {
@@ -221,7 +221,7 @@ private fun UpgradeScreenTitlePreview() {
 }
 
 // All three flag combinations the app actually uses, in one place — the pair (true, false) is the
-// one that reads as a mistake at a glance, so seeing it render "SD Maid SE FOSS" in plain text is
+// one that reads as a mistake at a glance, so seeing it render "Obrix Cleaner FOSS" in plain text is
 // what documents it.
 @Preview2
 @Composable
@@ -306,7 +306,7 @@ internal fun UpgradeScreenScaffold(
 private fun UpgradeScreenScaffoldPreview() {
     PreviewWrapper {
         UpgradeScreenScaffold(
-            title = AnnotatedString("Support SD Maid"),
+            title = AnnotatedString("Support Obrix Cleaner"),
             onNavigateUp = {},
         ) { paddingValues ->
             UpgradeScreenContent(paddingValues = paddingValues) {
@@ -498,7 +498,7 @@ internal fun UpgradeHeroCard(
 // Preview copy matches the shipped preamble in length: the mascot/text split only reads correctly
 // if the text wraps like it does in the app.
 private const val PREVIEW_PREAMBLE =
-    "SD Maid has no ads and doesn't sell user data. Continued development is only made possible by you."
+    "Obrix Cleaner has no ads and doesn't sell user data. Continued development is only made possible by you."
 
 @Preview2
 @Composable

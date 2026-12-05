@@ -683,7 +683,7 @@ class SetupScreenTest : BaseComposeRobolectricTest() {
 
         composeRule.onAllNodesWithText(context.getString(R.string.setup_shizuku_card_title)).assertCountEquals(1)
         // Connected is not a reason to hide the way into the manager: it is how a user checks on
-        // the app SD Maid actually bound to.
+        // the app Obrix Cleaner actually bound to.
         composeRule
             .onAllNodesWithContentDescription(
                 context.getString(R.string.setup_shizuku_open_manager_action, "Shizuku")
@@ -933,7 +933,7 @@ class SetupScreenTest : BaseComposeRobolectricTest() {
     }
 
     @Test
-    fun `shizuku card asks to update SD Maid when it is too old for the manager`() {
+    fun `shizuku card asks to update Obrix Cleaner when it is too old for the manager`() {
         composeRule.setSetupContent {
             SetupScreen(
                 uiState = SetupUiState.Cards(
@@ -967,7 +967,7 @@ class SetupScreenTest : BaseComposeRobolectricTest() {
     )
 
     @Test
-    fun `shizuku card offers to ask again while the manager has not allowed SD Maid`() {
+    fun `shizuku card offers to ask again while the manager has not allowed Obrix Cleaner`() {
         var granted = 0
         composeRule.setSetupContent {
             SetupScreen(
@@ -999,7 +999,7 @@ class SetupScreenTest : BaseComposeRobolectricTest() {
     }
 
     @Test
-    fun `shizuku card sends the user to the manager when it denies SD Maid permanently`() {
+    fun `shizuku card sends the user to the manager when it denies Obrix Cleaner permanently`() {
         composeRule.setSetupContent {
             SetupScreen(
                 uiState = SetupUiState.Cards(

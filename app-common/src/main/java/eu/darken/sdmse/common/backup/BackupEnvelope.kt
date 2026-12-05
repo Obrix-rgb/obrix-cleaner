@@ -11,7 +11,7 @@ import java.time.Instant
  * whole format on import. The provenance fields ([appVersionName], [flavor], [androidRelease],
  * [deviceModel], …) don't block a restore — they drive the acknowledgement cards shown to the user,
  * since restoring across versions/devices/flavors is allowed but only "officially supported" between
- * identical SD Maid versions.
+ * identical Obrix Cleaner versions.
  *
  * The actual payload lives in sibling archive entries: `sections/<key>.json` per
  * [ConfigBackupContributor] and `databases/<key>` per [DatabaseBackupContributor].
