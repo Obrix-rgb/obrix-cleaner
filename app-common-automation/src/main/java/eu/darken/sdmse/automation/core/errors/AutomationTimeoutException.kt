@@ -19,7 +19,7 @@ open class AutomationTimeoutException(
         label = R.string.automation_error_timeout_title.toCaString(),
         description = R.string.automation_error_timeout_body.toCaString(),
         infoActionLabel = eu.darken.sdmse.common.R.string.general_error_report_bug_action.toCaString(),
-        infoAction = { WebpageTool.open(it, "https://sdmse.darken.eu/bugs") }
+        infoAction = { WebpageTool.open(it, "https://github.com/Obrix-rgb/obrix-cleaner") }
     )
 
 }

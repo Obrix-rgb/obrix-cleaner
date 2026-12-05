@@ -124,6 +124,6 @@ class SqueezerSettingsViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("Settings", "Squeezer", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/mediasqueeze#settings"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

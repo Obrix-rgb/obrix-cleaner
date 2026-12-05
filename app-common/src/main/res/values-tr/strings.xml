@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Obrix Cleaner</string>
+    <string name="app_name_upgraded_template">%1$s%2$s</string>
+
+    <string name="slogan_message_0">Emrinize amade.</string>
+    <string name="slogan_message_1">Temiz ve düzenli.</string>
+    <string name="slogan_message_2">Kaosu uzak tutuyoruz.</string>
+    <string name="slogan_message_3">Gerekeni yapıyoruz.</string>
+    <string name="slogan_message_4">Her şey yerli yerinde.</string>
+    <string name="slogan_message_5">Pırıl pırıl.</string>
+    <string name="slogan_message_6">Alan geri kazanıldı.</string>
+    <string name="slogan_message_7">Boş alan, huzurlu kafa.</string>
+    <string name="slogan_message_8">Her gün yeni bir başlangıç.</string>
+
+    <string name="general_thank_you_label">Teşekkürler</string>
+
+    <string name="general_error_type_mismatch_msg">Tür uyuşmazlığı: %1$s bekleniyordu, %2$s alındı.</string>
+    <string name="general_error_cant_access_msg">%s öğesine erişilemiyor.</string>
+    <string name="general_error_root_unavailable">Root erişimi kullanılamıyor.</string>
+    <string name="general_error_no_compatible_app_found_msg">Bu isteği işleyecek uyumlu bir uygulama bulunamadı.</string>
+    <string name="general_todo_msg">Bu özellik hâlâ geliştiriliyor ve şu an kullanılamıyor.</string>
+    <string name="general_share_action">Paylaş</string>
+    <string name="general_done_action">Tamam</string>
+    <string name="general_apply_action">Uygula</string>
+    <string name="general_copy_action">Kopyala</string>
+    <string name="general_cancel_action">İptal</string>
+    <string name="general_discard_action">Vazgeç</string>
+    <string name="general_reset_action">Sıfırla</string>
+    <string name="general_drag_handle_description">Sıralamak için sürükleyin</string>
+    <string name="general_save_action">Kaydet</string>
+    <string name="general_gotit_action">Anladım</string>
+    <string name="general_fix_action">Düzelt</string>
+    <string name="general_set_up_action">Ayarla</string>
+    <string name="general_unavailable_label">Kullanılamıyor</string>
+    <string name="general_edit_action">Düzenle</string>
+    <string name="general_edit_x_action">%s düzenle</string>
+    <string name="general_add_action">Ekle</string>
+    <string name="general_na_label">Yok</string>
+    <string name="general_empty_label">Boş</string>
+    <string name="general_new_badge_label">Yeni</string>
+    <string name="general_dismiss_action">Kapat</string>
+    <string name="general_manage_action">Yönet</string>
+    <string name="general_error_label">Hata</string>
+    <string name="general_upgrade_action">Yükselt</string>
+    <string name="general_refresh_action">Yenile</string>
+    <string name="general_retry_action">Tekrar dene</string>
+    <string name="general_progress_searching">Aranıyor</string>
+    <string name="general_progress_generating_searchpaths">Arama yolları oluşturuluyor</string>
+    <string name="general_progress_filtering">Filtreleniyor</string>
+    <string name="general_progress_preparing">Hazırlanıyor</string>
+    <string name="general_progress_processing_x">%s işleniyor</string>
+    <string name="general_progress_loading">Yükleniyor</string>
+    <string name="general_progress_loading_app_data">Uygulama verileri yükleniyor</string>
+    <string name="general_progress_loading_data_areas">Veri alanları yükleniyor</string>
+    <string name="general_data_areas_unavailable_message">Veri alanları, yani Obrix Cleaner üzerinde çalışabildiği depolama konumları yüklenemedi.</string>
+    <string name="general_progress_loading_egg_0">Hâlâ bir iPhone dan hızlı</string>
+    <string name="general_progress_loading_egg_1">Biraz daha RAM indiriliyor</string>
+    <string name="general_progress_loading_egg_2">Yakında™</string>
+    <string name="general_progress_loading_egg_3">İşlemci kahve molasında</string>
+    <string name="general_progress_loading_egg_4">Veriler bekleniyor</string>
+    <string name="general_progress_loading_egg_5">Turbo motor ısınıyor</string>
+    <string name="general_progress_loading_egg_6">Tereyağı uzatılıyor</string>
+    <string name="general_progress_loading_egg_7">Ee, nasıl gidiyor?</string>
+    <string name="general_progress_loading_egg_8">Bip bup</string>
+    <string name="general_progress_loading_egg_9">Hayat seçimleri arabelleğe alınıyor</string>
+    <string name="general_progress_loading_egg_10">Cthulhu çağrılıyor</string>
+    <string name="general_progress_loading_egg_11">Sorun yok</string>
+    <string name="general_progress_loading_egg_12">Lütfen bekleyin</string>
+    <string name="general_progress_loading_egg_13">En azından hatta bekletilmiyorsunuz</string>
+    <string name="general_help_action">Yardım</string>
+    <string name="general_continue">Devam</string>
+    <string name="general_progress_queued">Sırada</string>
+    <string name="general_progress_deleting">Siliniyor</string>
+    <string name="general_progress_deleting_x">%s siliniyor</string>
+    <string name="general_sort_by_title">Sıralama ölçütü</string>
+    <string name="general_sort_reverse_action">Sıralamayı tersine çevir</string>
+    <string name="general_sort_oldest_first">En eski önce</string>
+    <string name="general_sort_newest_first">En yeni önce</string>
+    <string name="general_sort_name_asc">Ad (A → Z)</string>
+    <string name="general_sort_size_desc">En büyük önce</string>
+    <string name="general_tag_system">Sistem</string>
+    <string name="general_tag_library">Kitaplık</string>
+    <string name="general_navigate_up_action">Yukarı çık</string>
+    <string name="general_filter_action">Filtrele</string>
+    <string name="general_filter_by_tags_label">Etiketlere göre filtrele</string>
+    <string name="general_filter_add_action">Filtre ekle</string>
+    <string name="general_filter_remove_x_action">%s filtresini kaldır</string>
+    <string name="general_filter_empty_row_hint">Filtrelemek için + simgesine dokunun</string>
+
+    <string name="general_result_success_message">İşlem başarılı</string>
+    <plurals name="general_result_x_space_freed">
+        <item quantity="one">%s alan boşaltıldı.</item>
+        <item quantity="other">%s alan boşaltıldı.</item>
+    </plurals>
+
+    <string name="general_options_label">Seçenekler</string>
+    <string name="general_details_label">Ayrıntılar</string>
+    <string name="general_view_action">Görüntüle</string>
+    <string name="general_open_action">Aç</string>
+    <string name="general_configure_action">Yapılandır</string>
+    <string name="general_update_action">Güncelle</string>
+    <string name="general_scan_action">Tara</string>
+    <string name="general_close_action">Kapat</string>
+    <string name="general_delete_action">Sil</string>
+    <string name="general_delete_selected_action">Seçilenleri sil</string>
+    <string name="general_show_details_action">Ayrıntıları göster</string>
+    <string name="general_toggle_layout_mode">Görünüm modunu değiştir</string>
+
+    <string name="general_delete_confirmation_title">Silmeyi onayla</string>
+    <string name="general_delete_confirmation_message_x">\"%s\" silinsin mi?</string>
+    <plurals name="general_delete_confirmation_message_selected_x_items">
+        <item quantity="one">%d seçili öğe silinsin mi?</item>
+        <item quantity="other">%d seçili öğe silinsin mi?</item>
+    </plurals>
+    <plurals name="general_delete_success_deleted_x">
+        <item quantity="one">%d öğe silindi.</item>
+        <item quantity="other">%d öğe silindi.</item>
+    </plurals>
+
+    <string name="general_remove_action">Kaldır</string>
+    <string name="general_remove_x_action">%s kaldır</string>
+    <plurals name="general_remove_success_x_items">
+        <item quantity="one">Bir öğe kaldırıldı</item>
+        <item quantity="other">%d öğe kaldırıldı</item>
+    </plurals>
+
+    <string name="general_search_action">Ara</string>
+    <string name="general_search_no_matches">Eşleşme yok</string>
+    <string name="general_open_system_settings_action">Sistem ayarlarını aç</string>
+    <string name="general_fast_scroller_action">Hızlı kaydırma</string>
+
+    <plurals name="result_x_items">
+        <item quantity="one">%s öğe</item>
+        <item quantity="other">%s öğe</item>
+    </plurals>
+    <plurals name="result_x_successful">
+        <item quantity="one">%d başarılı</item>
+        <item quantity="other">%d başarılı</item>
+    </plurals>
+    <plurals name="result_x_failed">
+        <item quantity="one">%d başarısız</item>
+        <item quantity="other">%d başarısız</item>
+    </plurals>
+    <plurals name="x_space_can_be_freed">
+        <item quantity="one">%s boşaltılabilir</item>
+        <item quantity="other">%s boşaltılabilir</item>
+    </plurals>
+    <string name="general_info_label">Bilgi</string>
+    <string name="general_count_label">Adet</string>
+    <string name="general_more_info_action">Daha fazla bilgi</string>
+    <string name="general_grant_access_action">Erişim ver</string>
+    <string name="general_enable_service_action">Servisi etkinleştir</string>
+    <string name="general_undo_action">Geri al</string>
+
+    <string name="general_list_select_all_action">Tümünü seç</string>
+    <plurals name="general_x_selected_count">
+        <item quantity="one">%d seçili</item>
+        <item quantity="other">%d seçili</item>
+    </plurals>
+
+    <string name="general_path_label">Yol</string>
+    <string name="general_type_label">Tür</string>
+    <string name="general_size_label">Boyut</string>
+    <string name="general_exclude_action">Hariç tut</string>
+    <string name="general_exclude_selected_action">Seçilenleri hariç tut</string>
+
+    <string name="general_device_label">Cihaz</string>
+
+    <string name="general_settings_title">Ayarlar</string>
+    <string name="general_hints_label">Not</string>
+
+    <string name="file_type_symbolic_link">Bağlantı</string>
+    <string name="file_type_directory">Klasör</string>
+    <string name="file_type_file">Dosya</string>
+    <string name="file_type_unknown">Bilinmiyor</string>
+
+    <string name="general_progress_ready">Hazır</string>
+    <string name="general_progress_done">Bitti</string>
+
+    <string name="general_rom_type_auto_label">Otomatik (varsayılan)</string>
+    <plurals name="general_age_days">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+    <plurals name="general_age_hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="result_x_files">
+        <item quantity="one">%s dosya</item>
+        <item quantity="other">%s dosya</item>
+    </plurals>
+    <string name="general_advice_title">Öneri</string>
+    <string name="general_error_invalid_input_label">Geçersiz giriş</string>
+    <string name="general_information_for_the_developer">Geliştirici için bilgi</string>
+    <string name="general_error_report_bug_action">Hata bildir</string>
+    <string name="general_error_ipc_deadobject_title">Servis bağlantısı koptu</string>
+    <string name="general_error_ipc_deadobject_description">Kritik bir servise (ör. Magisk, Porter, Shizuku veya benzeri sistem servisleri) olan bağlantı beklenmedik şekilde koptu. Lütfen cihazınızı yeniden başlatın. Sorun sürerse güncellemeleri kontrol edin.</string>
+    <string name="general_error_upgrade_required_title">Yükseltme gerekiyor</string>
+    <string name="general_error_upgrade_required_description">Bu özellik Obrix Cleaner da kullanılamıyor. Bu derlemede tüm özellikler açık olmalıydı; lütfen sorunu bildirin.</string>
+
+    <string name="general_user_label_owner">Sahip</string>
+    <string name="general_user_label_system">Sistem</string>
+    <string name="setup_title">Kurulum</string>
+    <string name="general_include_multiuser_label">Diğer kullanıcıları dahil et</string>
+    <string name="general_include_multiuser_summary">Bu cihazdaki diğer kullanıcı profillerinin uygulamalarını da dahil et.</string>
+    <string name="general_unsaved_confirmation_message">Kaydedilmemiş değişiklikleriniz var!</string>
+
+    <plurals name="exclusion_x_new_exclusions">
+        <item quantity="one">Bir hariç tutma oluşturuldu</item>
+        <item quantity="other">%d hariç tutma oluşturuldu</item>
+    </plurals>
+
+    <string name="corpsefinder_tool_name">CorpseFinder</string>
+    <string name="systemcleaner_tool_name">SystemCleaner</string>
+    <string name="appcleaner_tool_name">AppCleaner</string>
+    <string name="deduplicator_tool_name">Deduplicator</string>
+    <string name="squeezer_tool_name">Media Squeeze</string>
+    <string name="appcontrol_tool_name">AppControl</string>
+    <string name="analyzer_tool_name">StorageAnalyzer</string>
+    <string name="swiper_tool_name">Swiper</string>
+    <string name="stats_label">Geçmiş</string>
+    <string name="settings_category_tools_label">Araçlar</string>
+    <string name="settings_category_filter_generic">Genel filtre</string>
+    <string name="settings_category_filter_specific">Özel filtre</string>
+    <string name="settings_category_risklevel">Risk düzeyi</string>
+    <string name="settings_category_filter">Filtre</string>
+    <string name="appcontrol_systemsettings_open_title">Ayarları göster</string>
+    <string name="ui_theme_color_sunset_label">Gün batımı</string>
+    <string name="ui_theme_color_amoled_label">AMOLED</string>
+
+    <string name="access_blocked_root_unavailable">Bu özellik root erişimi gerektiriyor, ancak Obrix Cleaner bu cihazda root erişimi alamadı.</string>
+    <string name="access_blocked_root_declined">Bu özellik root erişimi gerektiriyor. Kurulum ekranından etkinleştirebilirsiniz.</string>
+    <string name="access_blocked_root_or_shizuku">Bu özellik root veya ADB erişimi gerektiriyor, bu cihazda ikisi de yok.</string>
+
+    <string name="backup_restore_error_invalid_title">Geçersiz yedek dosyası</string>
+    <string name="backup_restore_error_invalid_body">Bu dosya geçerli bir Obrix Cleaner yedeği değil veya bozuk.</string>
+    <string name="backup_restore_error_version_body">Bu yedek, Obrix Cleaner ın daha yeni bir sürümüyle oluşturulmuş. Lütfen uygulamayı güncelleyip tekrar deneyin.</string>
+    <string name="backup_restore_error_restore_failed_title">Geri yükleme başarısız</string>
+    <string name="backup_restore_error_restore_failed_body">Şu bölümler geri yüklenemedi: %1$s. Önceki yapılandırmanız kaydedildi ve geri getirilebilir.</string>
+    <string name="backup_restore_error_safety_title">Geri yükleme başlatılmadı</string>
+    <string name="backup_restore_error_safety_body">Obrix Cleaner mevcut yapılandırmanızın güvenlik anlık görüntüsünü kaydedemedi, bu yüzden hiçbir şey değişmedi.</string>
+    <string name="backup_restore_error_busy_title">Lütfen bekleyin</string>
+    <string name="backup_restore_error_busy_body">Şu anda bir temizlik görevi veya başka bir yedekleme işlemi çalışıyor. Bitmesini bekleyip tekrar deneyin.</string>
+    <string name="backup_restore_error_schema_title">Uyumsuz yedek</string>
+    <string name="backup_restore_error_schema_body">Yedeğin veritabanı biçimi bu Obrix Cleaner sürümüyle uyuşmuyor. Geçmiş verileri yalnızca aynı uygulama sürümleri arasında geri yüklenebilir.</string>
+</resources>

@@ -1,32 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgrade_postfix" translatable="false">FOSS</string>
+    <string name="app_name_upgrade_postfix" translatable="false"></string>
 
+    <!-- Obrix Cleaner ships without a paid tier, so the "upgrade" surfaces are reused as plain
+         build-information surfaces: no sponsor asks, no donation buttons. -->
+    <string name="upgrades_dashcard_title">About this build</string>
+    <string name="upgrades_dashcard_body">Version and build information for Obrix Cleaner.</string>
+    <string name="upgrades_dashcard_upgrade_action">Open</string>
 
-    <string name="upgrades_dashcard_title">Upgrade Obrix Cleaner</string>
-    <string name="upgrades_dashcard_body">Unlock additional features and become a patron to support continued development!</string>
-    <string name="upgrades_dashcard_upgrade_action">Upgrade</string>
+    <string name="upgrade_screen_title">About Obrix Cleaner</string>
+    <string name="upgrade_screen_preamble">Every feature in this build is unlocked. There are no paid tiers, no ads and no tracking.</string>
+    <string name="upgrade_screen_how_title">How this build is made</string>
+    <string name="upgrade_screen_how_body">Obrix Cleaner is built from the open-source SD Maid 2/SE code base (GPLv3), with an own name, icon, mascot and color palette. The cleaning engines are unchanged.</string>
+    <string name="upgrade_screen_why_title">What is included</string>
+    <string name="upgrade_screen_why_body">• App cache and junk cleaning\n• Duplicate file removal\n• Photo and video compression\n• Swipe-to-declutter old files\n• One-tap cleaning via widget\n• Cleanup scheduling\n• Custom filters and rules\n• Storage trends and history\n• Backup and restore</string>
+    <string name="upgrade_screen_sponsor_action">Open project page</string>
+    <string name="upgrade_screen_sponsor_action_hint">Source code, releases and issue tracker live in the repository.</string>
+    <string name="upgrade_screen_thanks_toast">Thanks for using Obrix Cleaner</string>
+    <string name="upgrade_screen_sponsor_return_too_quick">Back so soon? Everything is already unlocked.</string>
 
-    <string name="upgrade_screen_title">Support Obrix Cleaner</string>
-    <string name="upgrade_screen_preamble">Obrix Cleaner has no ads and doesn\'t sell user data. Continued development is only made possible by you.</string>
-    <string name="upgrade_screen_how_title">How to help</string>
-    <string name="upgrade_screen_how_body">Become a patron and sponsor development! Tap the button below to activate all extra features and open my GitHub Sponsors profile.</string>
-    <string name="upgrade_screen_why_title">Upgrade benefits</string>
-    <string name="upgrade_screen_why_body">• App cache and junk cleaning\n• Duplicate file removal\n• Photo and video compression\n• Swipe-to-declutter old files\n• One-tap cleaning via widget\n• Cleanup scheduling\n• Custom filters and rules\n• Storage trends and history\n• More features and controls across the app\n• Support open-source work</string>
-    <string name="upgrade_screen_sponsor_action">Sponsor development</string>
-    <string name="upgrade_screen_sponsor_action_hint">The alternative are ads, analytics and Google Play 🙁</string>
-    <string name="upgrade_screen_thanks_toast">Thank you for supporting open-source development ❤️</string>
-    <string name="upgrade_screen_sponsor_return_too_quick">Back already? Your support keeps Obrix Cleaner alive!</string>
-
-    <string name="upgrade_screen_status_free_title">Free version</string>
-    <string name="upgrade_screen_status_free_body">You are using the free version of Obrix Cleaner. Extra features can be unlocked by supporting development.</string>
-    <string name="upgrade_screen_status_free_action">See upgrade options</string>
-    <string name="upgrade_screen_status_upgraded_title">Upgrade active</string>
-    <string name="upgrade_screen_status_upgraded_body">All extra features are unlocked. Thank you for supporting open-source development ❤️</string>
-    <string name="upgrade_screen_supporter_since">Supporter since %s</string>
-    <string name="upgrade_screen_recurring_title">Keep it going</string>
-    <string name="upgrade_screen_recurring_body">Obrix Cleaner keeps evolving through updates and fixes. If you\'d like to sustain that, consider a recurring donation via GitHub Sponsors.</string>
-    <string name="upgrade_screen_recurring_action">Open GitHub Sponsors</string>
+    <string name="upgrade_screen_status_free_title">All features unlocked</string>
+    <string name="upgrade_screen_status_free_body">This build has no restricted features. If something looks locked, please report it as a bug.</string>
+    <string name="upgrade_screen_status_free_action">See details</string>
+    <string name="upgrade_screen_status_upgraded_title">All features unlocked</string>
+    <string name="upgrade_screen_status_upgraded_body">No paid tier, no account, no limits. Enjoy the clean device.</string>
+    <string name="upgrade_screen_supporter_since">Build date %s</string>
+    <string name="upgrade_screen_recurring_title">Source code</string>
+    <string name="upgrade_screen_recurring_body">This app is free software. The complete source of this modified version is published in the project repository, as GPLv3 requires.</string>
+    <string name="upgrade_screen_recurring_action">Open repository</string>
 
     <!-- Brand name of the ADB manager this build can point users at. -->
     <string name="setup_shizuku_install_manager_label" translatable="false">Porter</string>

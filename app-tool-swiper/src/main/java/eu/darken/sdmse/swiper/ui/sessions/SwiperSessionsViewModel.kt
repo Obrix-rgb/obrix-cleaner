@@ -237,6 +237,6 @@ class SwiperSessionsViewModel @Inject constructor(
     companion object {
         internal const val PICKER_REQUEST_KEY = "swiper_sessions_picker"
         private val TAG = logTag("Swiper", "Sessions", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/swiper"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

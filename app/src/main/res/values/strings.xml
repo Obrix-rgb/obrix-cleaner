@@ -125,11 +125,11 @@
     <string name="onboarding_welcome_body_beta">This is a beta (testing) build. Proceed with a sense of humor and a backup plan. Please report issues you encounter.</string>
     <string name="onboarding_welcome_continue_action">Continue</string>
 
-    <string name="onboarding_versus_title">Obrix Cleaner / Obrix Cleaner</string>
-    <string name="onboarding_versus_body1">Obrix Cleaner (aka. Obrix Cleaner 2) is the successor to Obrix Cleaner (aka. Obrix Cleaner 1). A new app, optimized for modern Android.</string>
-    <string name="onboarding_versus_body2">It\'s predecessor\'s architecture is over 7 years old and not designed for the challenges of newer Android versions. A complete redesign was necessary to continue development.</string>
-    <string name="onboarding_versus_body3">Consider switching to Obrix Cleaner for improved results.</string>
-    <string name="onboarding_versus_body4">Obrix Cleaner 1\'s \"pro status\" is unfortunately not transferable to Obrix Cleaner 2/SE. After 12 years of free updates, a new purchase is required to sustain development (feed the developer).</string>
+    <string name="onboarding_versus_title">About Obrix Cleaner</string>
+    <string name="onboarding_versus_body1">Obrix Cleaner is built on the open-source SD Maid 2/SE code base (GPLv3).</string>
+    <string name="onboarding_versus_body2">It keeps the cleaning engines, filter databases and privileged access (root, ADB/Shizuku) unchanged, and adds an own name, icon, mascot and color palette.</string>
+    <string name="onboarding_versus_body3">There is no paid tier: every tool works out of the box.</string>
+    <string name="onboarding_versus_body4">The complete source code of this modified version is published in the project repository, as the GPLv3 requires.</string>
     <string name="onboarding_versus_continue_action">Continue</string>
 
     <string name="onboarding_privacy_title">Privacy</string>

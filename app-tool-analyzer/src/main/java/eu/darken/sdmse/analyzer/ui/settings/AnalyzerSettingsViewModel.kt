@@ -84,6 +84,6 @@ class AnalyzerSettingsViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("Settings", "Analyzer", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/storageanalyzer#settings"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

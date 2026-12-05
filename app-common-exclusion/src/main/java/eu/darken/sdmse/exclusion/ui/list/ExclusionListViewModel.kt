@@ -195,7 +195,7 @@ class ExclusionListViewModel @Inject constructor(
     }
 
     fun openHelp() = launch {
-        webpageTool.open("https://sdmse.darken.eu/exclusions")
+        webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
     }
 
     fun requestImport() = launch {

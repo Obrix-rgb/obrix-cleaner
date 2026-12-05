@@ -57,6 +57,6 @@ class SwiperSettingsViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("Swiper", "Settings", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/swiper#settings"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

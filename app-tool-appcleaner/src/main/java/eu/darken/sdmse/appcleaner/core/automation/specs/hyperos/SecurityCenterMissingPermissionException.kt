@@ -29,7 +29,7 @@ class SecurityCenterMissingPermissionException(
             }
         },
         infoActionLabel = eu.darken.sdmse.common.R.string.general_help_action.toCaString(),
-        infoAction = { WebpageTool.open(it, "https://sdmse.darken.eu/appcleaner#commiuisecuritycenter") }
+        infoAction = { WebpageTool.open(it, "https://github.com/Obrix-rgb/obrix-cleaner") }
     )
 
     companion object {

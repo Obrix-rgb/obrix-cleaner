@@ -4,11 +4,18 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Obrix Cleaner: parildayan yildiz (temizlik / ferahlik) -->
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M54,26 L60.5,47.5 L82,54 L60.5,60.5 L54,82 L47.5,60.5 L26,54 L47.5,47.5 Z" />
+        android:pathData="M54,22 L56.4,28.6 L63,31 L56.4,33.4 L54,40 L51.6,33.4 L45,31 L51.6,28.6 Z" />
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M76,30 L78.2,36.8 L85,39 L78.2,41.2 L76,48 L73.8,41.2 L67,39 L73.8,36.8 Z" />
+        android:pathData="M54,62 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:pathData="M40,58 h28 a6,6 0 0 1 6,6 v7 a9,9 0 0 1 -9,9 h-22 a9,9 0 0 1 -9,-9 v-7 a6,6 0 0 1 6,-6 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M44,84 h20 a8,8 0 0 1 8,8 a8,8 0 0 1 -8,8 h-20 a8,8 0 0 1 -8,-8 a8,8 0 0 1 8,-8 z" />
 </vector>

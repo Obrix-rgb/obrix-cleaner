@@ -410,11 +410,9 @@ private fun BuildTypeRibbon(
                 )
                 Box(modifier = Modifier.padding(start = 2.dp)) {
                     Text(
-                        text = when (BuildConfigWrap.BUILD_TYPE) {
-                            BuildConfigWrap.BuildType.DEV -> "Dev"
-                            BuildConfigWrap.BuildType.BETA -> "Beta"
-                            BuildConfigWrap.BuildType.RELEASE -> ""
-                        },
+                        // Obrix Cleaner: no build-type badge is shown; the ribbon only carries the
+                        // version so a sideloaded build does not look like a developer preview.
+                        text = "",
                         style = MaterialTheme.typography.labelMedium,
                         fontWeight = FontWeight.Bold,
                     )

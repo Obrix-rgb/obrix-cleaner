@@ -226,6 +226,6 @@ class SystemCleanerListViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("SystemCleaner", "List", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/systemcleaner"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

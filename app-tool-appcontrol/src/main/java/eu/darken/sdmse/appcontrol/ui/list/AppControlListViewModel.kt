@@ -581,6 +581,6 @@ class AppControlListViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("AppControl", "List", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/appcontrol"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

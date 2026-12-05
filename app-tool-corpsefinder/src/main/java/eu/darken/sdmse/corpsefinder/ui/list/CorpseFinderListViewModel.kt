@@ -215,6 +215,6 @@ class CorpseFinderListViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("CorpseFinder", "List", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/corpsefinder"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

@@ -51,7 +51,7 @@ open class AutomationCompatibilityException(
             ),
         ).takeIf { suggestAdbSetup },
         infoActionLabel = eu.darken.sdmse.common.R.string.general_error_report_bug_action.toCaString(),
-        infoAction = { WebpageTool.open(it, "https://sdmse.darken.eu/bugs") }
+        infoAction = { WebpageTool.open(it, "https://github.com/Obrix-rgb/obrix-cleaner") }
     )
 
 }

@@ -110,7 +110,7 @@ fun SettingsScreenHost(
         onSupportClick = { vm.navTo(SupportRoute) },
         onAcknowledgementsClick = { vm.navTo(AcknowledgementsRoute) },
         onPrivacyClick = vm::openPrivacyPolicy,
-        onChangelogClick = { vm.openWebsite("https://sdmse.darken.eu/changelog") },
+        onChangelogClick = { vm.openWebsite("https://github.com/Obrix-rgb/obrix-cleaner/releases") },
         onChangelogLongClick = vm::showVersionInfos,
         onToolSettingsClick = { tool ->
             val route = when (tool) {

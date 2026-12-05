@@ -1,37 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
-    android:height="132dp"
+    android:height="124dp"
     android:viewportWidth="108"
-    android:viewportHeight="132">
-    <!-- Obrix Cleaner mascot: a friendly rounded caretaker holding a sparkle -->
-    <path
-        android:fillColor="#FF312E81"
-        android:pathData="M54,16 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
-    <path
-        android:fillColor="#FFB4B9FF"
-        android:pathData="M54,84 C34,84 20,92 16,108 C14,116 18,122 26,122 L82,122 C90,122 94,116 92,108 C88,92 74,84 54,84 Z" />
-    <path
-        android:fillColor="#FF6366F1"
-        android:pathData="M54,88 C38,88 26,95 22,108 L86,108 C82,95 70,88 54,88 Z" />
-    <!-- eyes -->
-    <path
-        android:fillColor="#FF0F172A"
-        android:pathData="M44,26 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
-    <path
-        android:fillColor="#FF0F172A"
-        android:pathData="M64,26 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
-    <path
-        android:strokeColor="#FF0F172A"
-        android:strokeWidth="4"
-        android:strokeLineCap="round"
-        android:fillColor="#00000000"
-        android:pathData="M44,40 Q54,50 64,40" />
-    <!-- sparkle in hand -->
+    android:viewportHeight="124">
+    <!-- Obrix Cleaner mascot: "Brix", a friendly maintenance robot -->
     <path
         android:fillColor="#FF22D3EE"
-        android:pathData="M88,52 L91,61 L100,64 L91,67 L88,76 L85,67 L76,64 L85,61 Z" />
+        android:pathData="M54,2 L56.6,9.4 L64,12 L56.6,14.6 L54,22 L51.4,14.6 L44,12 L51.4,9.4 Z" />
+    <path
+        android:fillColor="#FF312E81"
+        android:pathData="M52.5,20 h3 v8 h-3 z" />
+    <!-- head -->
     <path
         android:fillColor="#FF4F46E5"
-        android:pathData="M22,58 L24.5,65 L31.5,67.5 L24.5,70 L22,77 L19.5,70 L12.5,67.5 L19.5,65 Z" />
+        android:pathData="M54,30 m-28,0 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0" />
+    <!-- visor -->
+    <path
+        android:fillColor="#FF0B1020"
+        android:pathData="M38,26 h32 a7,7 0 0 1 7,7 v8 a11,11 0 0 1 -11,11 h-24 a11,11 0 0 1 -11,-11 v-8 a7,7 0 0 1 7,-7 z" />
+    <!-- eyes -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M46,38 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M62,38 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    <!-- smile -->
+    <path
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M46,45 Q54,51 62,45" />
+    <!-- arms -->
+    <path
+        android:fillColor="#FFB4B9FF"
+        android:pathData="M22,66 h10 a5,5 0 0 1 5,5 v14 a5,5 0 0 1 -5,5 h-10 a5,5 0 0 1 -5,-5 v-14 a5,5 0 0 1 5,-5 z" />
+    <path
+        android:fillColor="#FFB4B9FF"
+        android:pathData="M76,66 h10 a5,5 0 0 1 5,5 v14 a5,5 0 0 1 -5,5 h-10 a5,5 0 0 1 -5,-5 v-14 a5,5 0 0 1 5,-5 z" />
+    <!-- body -->
+    <path
+        android:fillColor="#FF6366F1"
+        android:pathData="M44,58 h20 a12,12 0 0 1 12,12 v20 a14,14 0 0 1 -14,14 h-16 a14,14 0 0 1 -14,-14 v-20 a12,12 0 0 1 12,-12 z" />
+    <!-- chest light -->
+    <path
+        android:fillColor="#FF22D3EE"
+        android:pathData="M54,74 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <!-- feet -->
+    <path
+        android:fillColor="#FF312E81"
+        android:pathData="M36,104 h14 a5,5 0 0 1 0,10 h-14 a5,5 0 0 1 0,-10 z" />
+    <path
+        android:fillColor="#FF312E81"
+        android:pathData="M58,104 h14 a5,5 0 0 1 0,10 h-14 a5,5 0 0 1 0,-10 z" />
+    <!-- sparkle the robot is polishing -->
+    <path
+        android:fillColor="#FFB4B9FF"
+        android:pathData="M92,84 L94.2,90.8 L101,93 L94.2,95.2 L92,102 L89.8,95.2 L83,93 L89.8,90.8 Z" />
 </vector>

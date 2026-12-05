@@ -140,7 +140,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#storage-access-framework")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 },
                             ).takeIf { it.state.paths.isNotEmpty() }
 
@@ -156,7 +156,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#manage-storage")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 },
                             )
 
@@ -173,7 +173,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#root-access")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 },
                                 onRetry = { launch { rootSetupModule.refresh() } },
                             )
@@ -190,7 +190,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#usage-statistics")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 }
                             )
 
@@ -216,16 +216,16 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#accessibility-service")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 },
                                 onRestrictionsShow = {
                                     events.tryEmit(SetupEvents.ShowOurDetailsPage(state.liftRestrictionsIntent))
                                 },
                                 onRestrictionsHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#acs-appops-restrictions")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 },
                                 onAdvancedProtectionHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#acs-advanced-protection")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 },
                             )
 
@@ -241,7 +241,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://sdmse.darken.eu/setup#notifications")
+                                    webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
                                 }
                             )
 
@@ -263,7 +263,7 @@ class SetupViewModel @Inject constructor(
                                         when (state.backend) {
                                             AdbBackend.PORTER -> adbManagerInstallGuide.porterHelpUrl
                                             AdbBackend.SHIZUKU ->
-                                                "https://sdmse.darken.eu/setup#shizuku"
+                                                "https://github.com/Obrix-rgb/obrix-cleaner"
                                         }
                                     )
                                 },
@@ -383,15 +383,15 @@ class SetupViewModel @Inject constructor(
     }
 
     fun openSetupHelp() {
-        webpageTool.open("https://sdmse.darken.eu/setup")
+        webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
     }
 
     fun openSafMissingAppHelpUrl() {
-        webpageTool.open("https://sdmse.darken.eu/setup#saf-open_document_tree-activitynotfoundexception")
+        webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
     }
 
     fun openSafWrongPathHelpUrl() {
-        webpageTool.open("https://sdmse.darken.eu/setup#storage-access-framework")
+        webpageTool.open("https://github.com/Obrix-rgb/obrix-cleaner")
     }
 
     fun navToDataAreas() {

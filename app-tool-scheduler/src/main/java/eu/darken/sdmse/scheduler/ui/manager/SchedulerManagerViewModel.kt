@@ -351,7 +351,7 @@ class SchedulerManagerViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("Scheduler", "Manager", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/scheduler"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fails if a link into the docs site points at a page or heading that the built site lacks.
 
-Checks every https://sdmse.darken.eu/... URL in the repository's sources (the app opens these) and
+Checks every https://github.com/Obrix-rgb/obrix-cleaner URL in the repository's sources (the app opens these) and
 every internal link inside the built site. URLs in .kt files that the app localizes must also have a
 page in every docs language.
 

@@ -242,6 +242,6 @@ class AppCleanerSettingsViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("Settings", "AppCleaner", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/appcleaner#settings"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
     }
 }

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="upgrades_dashcard_title">Bu derleme hakkında</string>
+    <string name="upgrades_dashcard_body">Obrix Cleaner sürüm ve derleme bilgileri.</string>
+    <string name="upgrades_dashcard_upgrade_action">Aç</string>
+
+    <string name="upgrade_screen_title">Obrix Cleaner hakkında</string>
+    <string name="upgrade_screen_preamble">Bu derlemede tüm özellikler açık. Ücretli sürüm, reklam veya izleme yok.</string>
+    <string name="upgrade_screen_how_title">Bu derleme nasıl üretiliyor</string>
+    <string name="upgrade_screen_how_body">Obrix Cleaner, açık kaynaklı SD Maid 2/SE kod tabanından (GPLv3) kendi adı, simgesi, maskotu ve renk paletiyle derlenir. Temizleme motorları değiştirilmedi.</string>
+    <string name="upgrade_screen_why_title">Neler var</string>
+    <string name="upgrade_screen_why_body">• Uygulama önbelleği ve çöp temizliği\n• Kopya dosya silme\n• Fotoğraf ve video sıkıştırma\n• Kaydırarak eski dosya ayıklama\n• Widget ile tek dokunuşta temizlik\n• Zamanlanmış temizlik\n• Özel filtreler ve kurallar\n• Depolama eğilimleri ve geçmiş\n• Yedekleme ve geri yükleme</string>
+    <string name="upgrade_screen_sponsor_action">Proje sayfasını aç</string>
+    <string name="upgrade_screen_sponsor_action_hint">Kaynak kodu, sürümler ve hata bildirimi depoda bulunur.</string>
+    <string name="upgrade_screen_thanks_toast">Obrix Cleaner ı kullandığınız için teşekkürler</string>
+    <string name="upgrade_screen_sponsor_return_too_quick">Hemen mi döndünüz? Her şey zaten açık.</string>
+
+    <string name="upgrade_screen_status_free_title">Tüm özellikler açık</string>
+    <string name="upgrade_screen_status_free_body">Bu derlemede kısıtlı özellik yok. Bir şey kilitli görünüyorsa lütfen hata olarak bildirin.</string>
+    <string name="upgrade_screen_status_free_action">Ayrıntıları gör</string>
+    <string name="upgrade_screen_status_upgraded_title">Tüm özellikler açık</string>
+    <string name="upgrade_screen_status_upgraded_body">Ücretli sürüm yok, hesap yok, sınır yok. Temiz cihazın keyfini sürün.</string>
+    <string name="upgrade_screen_supporter_since">Derleme tarihi %s</string>
+    <string name="upgrade_screen_recurring_title">Kaynak kodu</string>
+    <string name="upgrade_screen_recurring_body">Bu uygulama özgür yazılımdır. Bu değiştirilmiş sürümün tam kaynak kodu, GPLv3 gereği proje deposunda yayınlanır.</string>
+    <string name="upgrade_screen_recurring_action">Depoyu aç</string>
+</resources>

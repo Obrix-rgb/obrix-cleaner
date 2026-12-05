@@ -4,7 +4,7 @@ import java.util.Locale
 
 internal object DocsUrls {
 
-    private const val ORIGIN = "https://sdmse.darken.eu"
+    private const val ORIGIN = "https://github.com/Obrix-rgb/obrix-cleaner"
 
     // Docs language code to URL path, pinned to docs/_data/languages.json by DocsUrlsDataTest
     val LANGUAGE_PATHS = mapOf(
@@ -29,10 +29,13 @@ internal object DocsUrls {
     private val TRADITIONAL_CHINESE_REGIONS = setOf("TW", "HK", "MO")
 
     /**
-     * e.g. https://sdmse.darken.eu/setup#shizuku with [de-AT] -> https://sdmse.darken.eu/de/setup#shizuku
+     * e.g. https://github.com/Obrix-rgb/obrix-cleaner with [de-AT] -> https://github.com/Obrix-rgb/obrix-cleaner
      */
     fun localize(address: String, locales: List<Locale>): String {
-        if (!address.startsWith(ORIGIN)) return address
+        // Obrix Cleaner ships a single-language repository, so there is no /de/... style prefix to
+        // prepend; the upstream language mapping is kept only for reference.
+        if (address.startsWith(ORIGIN)) return address
+        if (!address.startsWith("https://github.com/Obrix-rgb/obrix-cleaner")) return address
         val rest = address.removePrefix(ORIGIN)
         if (rest.isNotEmpty() && rest[0] !in "/?#") return address
 

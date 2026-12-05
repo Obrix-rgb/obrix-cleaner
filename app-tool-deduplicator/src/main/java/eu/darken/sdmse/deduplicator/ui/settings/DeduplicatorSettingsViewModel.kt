@@ -144,7 +144,7 @@ class DeduplicatorSettingsViewModel @Inject constructor(
 
     companion object {
         private val TAG = logTag("Settings", "Deduplicator", "ViewModel")
-        private const val HELP_URL = "https://sdmse.darken.eu/deduplicator#settings"
+        private const val HELP_URL = "https://github.com/Obrix-rgb/obrix-cleaner"
         private const val SCAN_PATHS_REQUEST_KEY = "scan.location.paths"
     }
 }

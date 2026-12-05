@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dashboard_delete_all_message">Sonuçlar tüm araçlarda silinsin mi?</string>
+    <string name="dashboard_hero_freeable_headline">%1$s boşaltılabilir</string>
+    <string name="dashboard_hero_freed_headline">%1$s boşaltıldı</string>
+    <plurals name="dashboard_hero_freeable_x_items">
+        <item quantity="one">%d öğe kaldırılabilir</item>
+        <item quantity="other">%d öğe kaldırılabilir</item>
+    </plurals>
+    <plurals name="dashboard_hero_freed_x_items">
+        <item quantity="one">%d öğe kaldırıldı</item>
+        <item quantity="other">%d öğe kaldırıldı</item>
+    </plurals>
+    <string name="dashboard_hero_freeable_hint">Alan boşaltmak için düğmeye, önce göz atmak için bir etikete dokunun.</string>
+    <string name="dashboard_hero_freed_hint">Ayrıntılar için bir etikete dokunun.</string>
+    <string name="dashboard_hero_freed_residue">%1$s kaldı</string>
+    <string name="dashboard_hero_nothing_freed_headline">Hiçbir şey boşaltılamadı</string>
+    <string name="dashboard_hero_nothing_freed_caption">Temizlik bitti, ancak bulunan verilerin hiçbiri kaldırılamadı.</string>
+    <string name="dashboard_hero_nothing_freed_hint">Bazı veriler yalnızca erişilebilirlik servisi veya root gibi ek erişimle kaldırılabilir.</string>
+    <string name="dashboard_hero_locked_headline">%1$s bulundu</string>
+    <string name="dashboard_hero_scanned_timestamp_description">%1$s tarandı</string>
+    <string name="dashboard_hero_freed_timestamp_description">%1$s boşaltıldı</string>
+    <string name="dashboard_hero_nothing_freed_timestamp_description">%1$s denendi</string>
+    <string name="dashboard_settings_category">Panel</string>
+    <string name="dashboard_motd_title">Geliştiriciden mesaj</string>
+    <string name="dashboard_settings_oneclick_title">Tek Dokunuş Modu</string>
+    <string name="dashboard_settings_oneclick_summary">Paneldeki işlem düğmesine bir dokunuşla tüm araçlar için tarama ve silmeyi başlat, ek onay istemez.</string>
+    <string name="dashboard_settings_oneclick_tools_title">Tek Dokunuş Araçları</string>
+    <string name="dashboard_settings_oneclick_tools_desc">Hangi araçlar tek dokunuş işlemlerine dahil edilsin?</string>
+    <string name="dashboard_settings_summary_autoshow_title">Özeti otomatik göster</string>
+    <string name="dashboard_settings_summary_autoshow_summary">Panel işlem düğmesi kullanıldıktan sonra sonuç özetini otomatik aç. Kapalıyken açmak için alt çubuktaki boyut etiketine dokun.</string>
+    <string name="dashboard_card_config_title">Panel kartları</string>
+    <string name="dashboard_card_config_desc">Hangi kartların gösterileceğini ve sıralarını yapılandır</string>
+    <string name="dashboard_card_config_header_title">Sıralamak için sürükle, göstermek/gizlemek için değiştir</string>
+
+    <string name="tasks_activity_notification_channel_label">Etkin görevler</string>
+    <string name="tasks_activity_working_notification_title">Obrix Cleaner çalışıyor</string>
+    <plurals name="tasks_activity_active_notification_message">
+        <item quantity="one">%d etkin görev</item>
+        <item quantity="other">%d etkin görev</item>
+    </plurals>
+    <plurals name="tasks_activity_queued_notification_message">
+        <item quantity="one">%d görev sırada</item>
+        <item quantity="other">%d görev sırada</item>
+    </plurals>
+    <string name="tasks_result_notification_channel_label">Görev sonuçları</string>
+    <string name="tasks_result_subtext">Görev sonucu</string>
+    <string name="tasks_result_failed_msg">Görev başarıyla tamamlanmadı.</string>
+    <string name="tasks_timeout_error_label">Görev zaman aşımına uğradı</string>
+    <string name="tasks_timeout_error_desc">Görev çok uzun sürdü ve durduruldu. Lütfen tekrar deneyin.</string>
+
+    <string name="onboarding_welcome_title">Hoş geldiniz</string>
+    <string name="onboarding_welcome_body1">Obrix Cleaner dosyaları, uygulamaları ve depolamayı yönetir.</string>
+    <string name="onboarding_welcome_body2">Diğer uygulamaların arkasını temizleyerek depolama alanı kazanın. Gereksiz dosyaları silin, artık verileri kaldırın.</string>
+    <string name="onboarding_welcome_continue_action">Devam</string>
+
+    <string name="onboarding_privacy_title">Gizlilik</string>
+    <string name="onboarding_privacy_body1">Obrix Cleaner reklam içermez ve kullanıcı verilerini satmaz.</string>
+    <string name="onboarding_setup_title">Kurulum</string>
+    <string name="onboarding_setup_body1">Obrix Cleaner erişilebilen tüm veri alanlarını tarar.</string>
+    <string name="onboarding_setup_body2">Neye erişilebileceği cihazınıza, Android sürümünüze ve verilen izinlere bağlıdır.</string>
+    <string name="onboarding_setup_body3">Erişimleri ayarlayarak Obrix Cleaner ı kullanmaya başlayın.</string>
+    <string name="onboarding_setup_body4">Obrix Cleaner varsayılanları güvenli ve kapsamlı olacak şekilde ayarlanmıştır; çoğu kullanıcı için iyi bir denge sunar.</string>
+    <string name="onboarding_setup_continue_action">Devam</string>
+    <string name="onboarding_setup_tours_enabled_label">İpuçlarını göster</string>
+    <string name="onboarding_setup_tours_enabled_explanation">Ekranlarda kısa tanıtım balonları gösterilir.</string>
+
+    <string name="settings_privacy_policy_label">Gizlilik</string>
+    <string name="settings_privacy_policy_desc">Verilerin nasıl işlendiği</string>
+    <string name="settings_category_other_label">Diğer</string>
+    <string name="settings_upgrade_description">Derleme bilgisi ve sürüm</string>
+    <string name="general_settings_label">Genel</string>
+    <string name="general_settings_desc">Dil, tema ve genel davranış</string>
+    <string name="settings_category_ui_label">Görünüm</string>
+    <string name="ui_theme_mode_setting_label">Tema modu</string>
+    <string name="ui_theme_mode_setting_explanation">Açık, koyu veya sistemi izle.</string>
+    <string name="ui_theme_mode_dark_label">Koyu</string>
+    <string name="ui_theme_mode_light_label">Açık</string>
+    <string name="ui_theme_mode_system_label">Sistem</string>
+    <string name="ui_theme_style_setting_label">Tema stili</string>
+    <string name="ui_theme_style_setting_explanation">Renk doygunluğunu ve kontrastı ayarlar.</string>
+    <string name="ui_theme_style_default_label">Varsayılan</string>
+    <string name="ui_theme_style_materialyou_label">Material You</string>
+    <string name="ui_theme_style_mediumcontrast_label">Orta kontrast</string>
+    <string name="ui_theme_style_highcontrast_label">Yüksek kontrast</string>
+    <string name="ui_theme_color_setting_label">Renk paleti</string>
+    <string name="ui_theme_color_setting_explanation">Uygulamanın vurgu rengini seçin.</string>
+    <string name="ui_theme_color_setting_disabled_materialyou">Material You etkinken sistem rengi kullanılır.</string>
+    <string name="ui_theme_color_value_system">Sistem</string>
+    <string name="ui_previews_title">Önizlemeler</string>
+    <string name="ui_previews_summary">Listelerde dosya ve resim önizlemeleri göster.</string>
+    <string name="ui_language_override_label">Dil</string>
+    <string name="ui_language_override_desc">Sistem dilinden bağımsız olarak Obrix Cleaner için bir dil seçin. Şu an: %s</string>
+
+    <string name="settings_support_label">Destek</string>
+    <string name="settings_support_description">Belgeler, hata bildirimi ve hata ayıklama günlükleri</string>
+    <string name="documentation_label">Belgeler</string>
+    <string name="issue_tracker_label">Hata bildirimi</string>
+    <string name="issue_tracker_description">Sorunları bildirin veya öneride bulunun</string>
+    <string name="discord_label">Topluluk</string>
+    <string name="discord_description">Soru sorun ve diğer kullanıcılarla konuşun</string>
+    <string name="changelog_label">Sürüm notları</string>
+    <string name="settings_acknowledgements_label">Teşekkürler</string>
+    <string name="setup_label">Kurulum</string>
+    <string name="setup_incomplete_card_title">Kurulumu tamamla</string>
+    <string name="setup_incomplete_card_body">Daha iyi sonuçlar için Obrix Cleaner kurulumunu tamamlayın.</string>
+    <string name="setup_incomplete_card_continue_action">Devam</string>
+    <string name="setup_checking_card_body">Kurulum denetleniyor</string>
+
+    <string name="setup_saf_card_title">Dosya erişimi (SAF)</string>
+    <string name="setup_saf_card_body">Ek konumlara erişim vererek sonuçları iyileştirin.</string>
+    <string name="setup_manage_storage_card_title">Tüm depolamayı yönet</string>
+    <string name="setup_manage_storage_card_body">Obrix Cleaner ın depolamanızı yönetmesine izin verin.</string>
+    <string name="setup_root_card_title">Root erişimi</string>
+    <string name="setup_root_card_body">Mümkünse root erişimi kullanılsın mı? Root, daha fazla sistem klasörünü ve uygulamaların özel verilerini taramayı sağlar.</string>
+    <string name="setup_root_enable_root_use_label">Root kullan</string>
+    <string name="setup_root_disable_root_use_label">Root kullanma</string>
+    <string name="setup_shizuku_card_title">ADB erişimi (Shizuku / Porter)</string>
+    <string name="setup_shizuku_card_body">Obrix Cleaner ın ADB erişimini kullanmasına izin verin; sonuçlar iyileşir ve bazı özellikler açılır.</string>
+    <string name="setup_shizuku_install_manager_action">%1$s kur</string>
+    <string name="setup_shizuku_open_manager_action">%1$s aç</string>
+    <string name="setup_shizuku_enable_shizuku_use_label">ADB erişimini kullan</string>
+    <string name="setup_shizuku_disable_shizuku_use_label">ADB erişimini kullanma</string>
+    <string name="setup_permission_granted_label">İzin verildi</string>
+    <string name="setup_dismiss_hint">Gizle</string>
+    <string name="setup_usagestats_title">Kullanım istatistikleri</string>
+    <string name="setup_usagestats_body">Kullanım istatistikleri izni, uygulamalar hakkında daha fazla ayrıntıya erişim sağlar. Obrix Cleaner bunu fazladan önbellek boyutlarını bulmak için kullanır.</string>
+    <string name="setup_notification_title">Bildirimler</string>
+    <string name="setup_notification_body">Obrix Cleaner ın sürmekte olan işlemler veya önemli olaylar hakkında bildirim göndermesine izin verin.</string>
+    <string name="setup_acs_card_title">Erişilebilirlik servisi</string>
+    <string name="setup_acs_card_body">Erişilebilirlik servisi, Obrix Cleaner ın ekranla etkileşime geçmesini ve sıkıcı işlemleri otomatikleştirmesini sağlar; örneğin birçok ekranda \"Önbelleği temizle\" düğmesine dokunmak gibi.</string>
+    <string name="setup_acs_state_enabled">Etkin</string>
+    <string name="setup_acs_state_disabled">Devre dışı</string>
+    <string name="setup_acs_state_running">Çalışıyor</string>
+    <string name="setup_acs_consent_positive_action">İzin ver</string>
+    <string name="setup_acs_consent_negative_action">Vazgeç</string>
+    <string name="setup_inventory_card_title">Uygulama listesi</string>
+    <string name="setup_inventory_card_body">Obrix Cleaner, hiçbir kurulu uygulamaya ait olmayan dosyaları bulabilmek için hangi uygulamaların kurulu olduğunu bilmek zorundadır.</string>
+    <string name="dataarea_warningcard_label">Veri alanları</string>
+    <string name="dataarea_warningcard_empty_message">Obrix Cleaner taranacak bir veri alanı bulamadı. Kurulumu tamamladınız mı?</string>
+    <string name="dataarea_warningcard_reload_action">Yeniden yükle</string>
+
+    <string name="general_error_setup_require_label">Kurulum gerekiyor</string>
+    <string name="general_error_setup_require_msg">Bu özelliği kullanmadan önce kurulumu tamamlayın.</string>
+
+    <string name="onboarding_versus_title">Obrix Cleaner hakkında</string>
+    <string name="onboarding_versus_body1">Obrix Cleaner, açık kaynaklı SD Maid 2/SE kod tabanı (GPLv3) üzerine kuruludur.</string>
+    <string name="onboarding_versus_body2">Temizleme motorları, filtre veritabanları ve ayrıcalıklı erişim (root, ADB/Shizuku) aynı kalır; buna kendi adı, simgesi, maskotu ve renk paleti eklenir.</string>
+    <string name="onboarding_versus_body3">Ücretli sürüm yok: her araç kutudan çıktığı gibi çalışır.</string>
+    <string name="onboarding_versus_body4">Bu değiştirilmiş sürümün tam kaynak kodu, GPLv3 gereği proje deposunda yayınlanır.</string>
+    <string name="onboarding_versus_continue_action">Devam</string>
+</resources>
