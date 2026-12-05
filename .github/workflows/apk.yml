@@ -25,13 +25,18 @@ jobs:
       - name: Gradle cache
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: SDK packages
+      - name: Android SDK packages
         run: |
-          sdkmanager "platforms;android-36" "build-tools;36.0.0" > /dev/null
-          yes | sdkmanager --licenses > /dev/null || true
+          set -e
+          export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          export ANDROID_SDK_ROOT="$ANDROID_HOME"
+          SDKM=$(ls "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager 2>/dev/null | head -n 1)
+          echo "sdkmanager: $SDKM"
+          yes | "$SDKM" --licenses > /dev/null 2>&1 || true
+          "$SDKM" --install "platform-tools" "platforms;android-36" "build-tools;36.0.0" > /dev/null
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
 
       - name: Decode keystore
         run: base64 -d keystore.b64 > "$RUNNER_TEMP/obrix.jks"
@@ -62,7 +67,7 @@ jobs:
         run: |
           mkdir -p out
           APK=$(find app/build/outputs/apk -name "*.apk" | head -n 1)
-          echo "Seçilen APK: $APK"
+          echo "Secilen APK: $APK"
           cp "$APK" out/Obrix-Cleaner.apk
           ls -lh out
 
@@ -79,8 +84,8 @@ jobs:
           name: Obrix Cleaner build ${{ github.run_number }}
           files: out/Obrix-Cleaner.apk
           body: |
-            Automated build of Obrix Cleaner — GPLv3 fork of SD Maid 2/SE.
+            Automated build of Obrix Cleaner - GPLv3 fork of SD Maid 2/SE.
 
             * Commit: `${{ github.sha }}`
             * Paket: `dev.obrix.cleaner`
-            * Tüm özellikler açık (Pro kilidi yok)
+            * Tum ozellikler acik (Pro kilidi yok)
