@@ -19,8 +19,11 @@ Değişiklik tarihi: **5 Aralık 2026**
 2. **Bağış / "yükselt" akışı kaldırıldı.** GitHub Sponsors ve Buy Me a Coffee bağlantıları
    kaldırıldı; bağlantılar bu deponun adresine yönlendirilir. Reklam, analitik veya izleme
    eklenmedi.
-3. **Yeniden markalama.** Uygulama adı ve tüm varsayılan metinlerde marka adı **Obrix Cleaner**;
-   yeni adaptive icon, monokrom katman ve bildirim ikonu.
+3. **Yeniden markalama + yeni maskot.** Uygulama adı ve tüm varsayılan metinlerde marka adı
+   **Obrix Cleaner**. Yeni adaptive icon, monokrom katman ve bildirim ikonu; ayrıca upstream'in
+   Lottie maskot animasyonu (`assets/lottie/mascot_animation_coffee_relaxed.json`), sabit kare
+   PNG'si, sezonluk şapkaları ve `splash_mascot.png` kaldırıldı; yerine orijinal vektör maskot
+   (`obrix_mascot.xml`) geldi. `SdmMascot` composable'ının imzası korundu.
 4. **Yeni renk paleti.** Varsayılan tema indigo/turkuaz aralığına taşındı.
 5. **Paket kimliği:** `dev.obrix.cleaner` (uygulama kimliği). Dahili Kotlin paket adları
    (`eu.darken.sdmse.*`) GPL kaynağıyla aynı bırakılmıştır.
