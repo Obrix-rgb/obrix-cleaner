@@ -1,0 +1,86 @@
+name: Build APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: SDK packages
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;36.0.0" > /dev/null
+          yes | sdkmanager --licenses > /dev/null || true
+
+      - name: Decode keystore
+        run: base64 -d keystore.b64 > "$RUNNER_TEMP/obrix.jks"
+
+      - name: Build release APK
+        id: rel
+        continue-on-error: true
+        env:
+          STORE_PATH: ${{ runner.temp }}/obrix.jks
+          STORE_PASSWORD: obrixcleaner
+          KEY_ALIAS: obrix
+          KEY_PASSWORD: obrixcleaner
+          GRADLE_OPTS: -Xmx4g -Dorg.gradle.daemon=false
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleFossRelease \
+            -x lint -x lintVitalFossRelease -x lintVitalRelease -x test \
+            --no-daemon --console=plain
+
+      - name: Build debug APK (fallback)
+        if: steps.rel.outcome == 'failure'
+        env:
+          GRADLE_OPTS: -Xmx4g -Dorg.gradle.daemon=false
+        run: |
+          ./gradlew :app:assembleFossDebug -x lint -x test --no-daemon --console=plain
+
+      - name: Collect APK
+        run: |
+          mkdir -p out
+          APK=$(find app/build/outputs/apk -name "*.apk" | head -n 1)
+          echo "Seçilen APK: $APK"
+          cp "$APK" out/Obrix-Cleaner.apk
+          ls -lh out
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: obrix-cleaner-apk
+          path: out/Obrix-Cleaner.apk
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Obrix Cleaner build ${{ github.run_number }}
+          files: out/Obrix-Cleaner.apk
+          body: |
+            Automated build of Obrix Cleaner — GPLv3 fork of SD Maid 2/SE.
+
+            * Commit: `${{ github.sha }}`
+            * Paket: `dev.obrix.cleaner`
+            * Tüm özellikler açık (Pro kilidi yok)

@@ -1,0 +1,28 @@
+Obrix Cleaner
+=============
+
+This distribution is a modified version of SD Maid 2/SE.
+
+Upstream project: https://github.com/d4rken-org/sdmaid-se
+Upstream copyright: Copyright (C) Matthias Urhahn and SD Maid 2/SE contributors.
+License: GNU General Public License v3.0 (see LICENSE).
+
+Modifications (2026-12-05), performed for this repository:
+  * The "Pro"/supporter entitlement check in the FOSS flavor was removed; all features
+    are always unlocked (UpgradeRepoFoss.Info.isPro = true).
+  * Donation/"upgrade" entry points and outbound donation links were removed.
+  * Rebranding: application name, default strings, launcher icon, notification icon.
+  * New default color palette (indigo/turquoise).
+  * Distinct application id: dev.obrix.cleaner.
+  * Assets that the upstream project excludes from its GPL grant were removed:
+    icons/logos/mascots, marketing images, animations, documentation, store texts and
+    translations. The app therefore ships only the English source strings.
+
+No ads, analytics or telemetry were added. The cleaning engines, filter databases and
+root/ADB/Shizuku/accessibility automation are unmodified.
+
+This build is not affiliated with, endorsed by, or distributed by the upstream author.
+"SD Maid" is a name/mark of its respective owner and is not used in this repository.
+
+Source code for this modified version is available in this repository, as required by
+GPLv3 section 5.
