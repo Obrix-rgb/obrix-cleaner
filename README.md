@@ -25,6 +25,15 @@ Değişiklik tarihi: **5 Aralık 2026**
    PNG'si, sezonluk şapkaları ve `splash_mascot.png` kaldırıldı; yerine orijinal vektör maskot
    (`obrix_mascot.xml`) geldi. `SdmMascot` composable'ının imzası korundu.
 4. **Yeni renk paleti.** Varsayılan tema indigo/turkuaz aralığına taşındı.
+4b. **Yeni maskot ve simge.** Orijinal "Brix" vektör maskotu hem uygulama içinde hem de
+   launcher adaptive icon'un ön katmanında kullanılır.
+4c. **Türkçe arayüz.** `values-tr` kaynakları eklendi: genel eylemler, paneller, ayarlar,
+   kurulum ekranları ve derleme bilgisi ekranı çevrildi. Araç içi (SystemCleaner/AppCleaner/…)
+   ekranları henüz İngilizce; çevrilmeyen anahtarlar otomatik olarak İngilizceye düşer.
+4d. **Rozet ve slogan temizliği.** "FOSS" sürüm rozeti, "Dev" derleme etiketi ve upstream
+   sloganları ("Bytes, be gone!" vb.) kaldırıldı; yerine kendi slogan seti geldi.
+4e. **Tüm dış bağlantılar bu depoya yönlendirildi.** `sdmse.darken.eu`, Discord daveti ve
+   upstream sorun takipçisi yerine depo/release/sorunlar adresleri kullanılır.
 5. **Paket kimliği:** `dev.obrix.cleaner` (uygulama kimliği). Dahili Kotlin paket adları
    (`eu.darken.sdmse.*`) GPL kaynağıyla aynı bırakılmıştır.
 6. **Lisans kapsamı dışındaki varlıklar çıkarıldı.** Upstream README'sine göre ikon/logo/maskot,
