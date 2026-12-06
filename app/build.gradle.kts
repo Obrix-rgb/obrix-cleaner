@@ -37,6 +37,10 @@ android {
         testInstrumentationRunnerArguments["clearPackageData"] = "true"
 
         buildConfigField("String", "PACKAGENAME", "\"dev.obrix.cleaner\"")
+        // Obrix Cleaner: GitHub Actions passes its monotonically increasing run number so the
+        // in-app update check can compare "build-N" release tags without semver.
+        val obrixBuildNumber = (project.findProperty("obrixBuild") as String?) ?: "0"
+        buildConfigField("String", "BUILD_NUMBER", "\"$obrixBuildNumber\"")
         buildConfigField("String", "GITSHA", "\"${commitHashProvider.get()}\"")
         buildConfigField("String", "VERSION_CODE", "\"${projectConfig.version.code}\"")
         buildConfigField("String", "VERSION_NAME", "\"${projectConfig.version.name}\"")

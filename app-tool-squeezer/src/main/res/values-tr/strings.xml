@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="squeezer_explanation_short">Depolama alanı kazanmak için resimleri ve videoları sıkıştırın.</string>
+    <plurals name="squeezer_result_x_images_found">
+        <item quantity="one">%d öğe bulundu</item>
+        <item quantity="other">%d öğe bulundu</item>
+    </plurals>
+    <plurals name="squeezer_result_x_estimated_savings">
+        <item quantity="one">~%s kazanılabilir</item>
+        <item quantity="other">~%s kazanılabilir</item>
+    </plurals>
+    <plurals name="squeezer_result_x_images_compressed">
+        <item quantity="one">%d öğe sıkıştırıldı</item>
+        <item quantity="other">%d öğe sıkıştırıldı</item>
+    </plurals>
+    <plurals name="squeezer_result_x_items_failed">
+        <item quantity="one">%d başarısız</item>
+        <item quantity="other">%d başarısız</item>
+    </plurals>
+    <plurals name="squeezer_result_x_metadata_unpreservable">
+        <item quantity="one">%d değiştirilmedi (üst veri korunamadı)</item>
+        <item quantity="other">%d değiştirilmedi (üst veri korunamadı)</item>
+    </plurals>
+    <plurals name="squeezer_result_x_skipped_inaccessible">
+        <item quantity="one">%d dosya atlandı (erişilemiyor)</item>
+        <item quantity="other">%d dosya atlandı (erişilemiyor)</item>
+    </plurals>
+    <plurals name="squeezer_result_x_skipped_lossy_aux">
+        <item quantity="one">%d atlandı (HDR/derinlik korunur)</item>
+        <item quantity="other">%d atlandı (HDR/derinlik korunur)</item>
+    </plurals>
+    <plurals name="squeezer_result_x_skipped_motion_photo">
+        <item quantity="one">%d atlandı (Motion Photo)</item>
+        <item quantity="other">%d atlandı (Motion Photo)</item>
+    </plurals>
+    <plurals name="squeezer_result_x_skipped_oversized">
+        <item quantity="one">%d atlandı (çok büyük fotoğraf)</item>
+        <item quantity="other">%d atlandı (çok büyük fotoğraf)</item>
+    </plurals>
+    <plurals name="squeezer_result_x_skipped_protected">
+        <item quantity="one">%d atlandı (korumalı)</item>
+        <item quantity="other">%d atlandı (korumalı)</item>
+    </plurals>
+    <plurals name="squeezer_result_x_unchanged_not_smaller">
+        <item quantity="one">%d değişmedi (daha küçük değil)</item>
+        <item quantity="other">%d değişmedi (daha küçük değil)</item>
+    </plurals>
+    <plurals name="squeezer_preview_x_images">
+        <item quantity="one">%d öğe seçildi</item>
+        <item quantity="other">%d öğe seçildi</item>
+    </plurals>
+    <string name="squeezer_min_size_title">En küçük dosya boyutu</string>
+    <string name="squeezer_min_size_description">Bu boyuttan küçük dosyaları atla.</string>
+    <string name="squeezer_min_age_title">En az dosya yaşı</string>
+    <string name="squeezer_min_age_description">Yalnızca bu yaştan eski dosyaları dahil et.</string>
+    <string name="squeezer_compression_settings_label">Genel</string>
+    <string name="squeezer_quality_description">Daha düşük kalite daha küçük dosya boyutu ama daha düşük görsel kalite demektir.</string>
+    <string name="squeezer_types_category_label">Resim ayarları</string>
+    <string name="squeezer_protected_category_label">Neler kaybolur</string>
+    <string name="squeezer_video_settings_category_label">Video ayarları</string>
+    <string name="squeezer_type_jpeg_title">JPEG</string>
+    <string name="squeezer_type_jpeg_description">JPEG resimleri (.jpg, .jpeg) dahil et. Yeniden kodlama Android\'in yerleşik JPEG kodlayıcısını kullanır. Tarih, konum ve diğer EXIF üst verileri korunur.</string>
+    <string name="squeezer_type_webp_title">WebP</string>
+    <string name="squeezer_type_webp_description">WebP resimleri (.webp) dahil et. Yeniden kodlama Android\'in yerleşik WebP kodlayıcısını kullanır. Tarih, konum ve diğer EXIF üst verileri korunur.</string>
+    <string name="squeezer_type_heic_title">HEIC/HEIF</string>
+    <string name="squeezer_type_heic_description">HEIC/HEIF resimleri (.heic, .heif) dahil et. Tarih, konum ve diğer EXIF üst verileri korunur. HDR kazanç haritaları, derinlik verisi ve Live/Motion Photo eşleri korunamaz; çok resimli dosyalar atlanır.</string>
+    <string name="squeezer_type_video_title">MP4 video</string>
+    <string name="squeezer_type_video_description">MP4 video dosyalarını (.mp4) dahil et. Video izi cihazın kendi video kodlayıcısıyla daha düşük bit hızında yeniden kodlanır, ses izi değiştirilmeden kopyalanır ve dosya MP4 olarak kalır.</string>
+    <string name="squeezer_skip_compressed_title">Önceden sıkıştırılanları atla</string>
+    <string name="squeezer_skip_compressed_description">Obrix Cleaner tarafından zaten sıkıştırılmış dosyaları atla.</string>
+    <string name="squeezer_exif_marker_title">EXIF işareti yaz</string>
+    <string name="squeezer_exif_marker_description">Sıkıştırma geçmişi temizlense bile yeniden sıkıştırmayı önlemek için resmin EXIF kullanıcı yorumu alanına bir işaret ekle.</string>
+    <string name="squeezer_include_lossy_aux_title">HDR ve derinlik fotoğraflarını sıkıştır</string>
+    <string name="squeezer_include_lossy_aux_description">HDR veya derinlik verisi olan fotoğrafları dahil et. Sıkıştırma bu veriyi kaldırır: HDR fotoğraflar normal fotoğraf olur, portre fotoğraflar arka plan bulanıklığının verisini kaybeder. Çok resimli HEIC dosyaları atlanmaya devam eder.</string>
+    <string name="squeezer_include_motion_photos_title">Motion Photo\'ları sıkıştır</string>
+    <string name="squeezer_include_motion_photos_description">Motion Photo\'ları dahil et. Sıkıştırma hareketsiz görüntüyü korur, video klibi kaldırır.</string>
+    <string name="squeezer_include_oversized_title">Çok büyük fotoğrafları sıkıştır</string>
+    <string name="squeezer_include_oversized_description">Genişliği veya yüksekliği 8192 piksel ve üzeri olan fotoğrafları dahil et. Sıkıştırma genişlik ve yüksekliği yarıya indirir, ikisi de 8192 pikselin altına inene kadar gerekirse tekrar yarıya indirir.</string>
+    <string name="squeezer_estimated_savings_format">~%s kazanç</string>
+    <string name="squeezer_no_savings_expected">Sınırlı kazanç</string>
+    <string name="squeezer_current_size_format">Boyut: %s</string>
+    <string name="squeezer_chip_compressed_before">Sıkıştırıldı</string>
+    <string name="squeezer_chip_hdr_depth">HDR/derinlik</string>
+    <string name="squeezer_chip_motion_photo">Motion Photo</string>
+    <string name="squeezer_chip_downscaled">Küçültüldü</string>
+    <string name="squeezer_markers_dialog_title">Bu işaretler hakkında</string>
+    <string name="squeezer_markers_compressed_before_description">Obrix Cleaner bu dosyayı zaten sıkıştırdı. Yeniden sıkıştırmak kaliteden çalar ve çok az kazanç sağlar.</string>
+    <string name="squeezer_markers_hdr_depth_description">Bu fotoğrafta sıkıştırmanın koruyamayacağı HDR veya derinlik verisi var. HDR fotoğraf normal fotoğrafa döner, portre fotoğraf arka plan bulanıklığı için kullanılan derinlik verisini kaybeder.</string>
+    <string name="squeezer_markers_motion_photo_description">Bu bir Motion Photo. Sıkıştırma hareketsiz görüntüyü korur, video klibi kaldırır.</string>
+    <string name="squeezer_markers_downscaled_description">Bu fotoğraf 8192 piksel veya daha geniş/yüksek. Sıkıştırma genişlik ve yüksekliği yarıya indirir, ikisi de 8192 pikselin altına inene kadar gerekirse tekrar yarıya indirir.</string>
+    <string name="squeezer_compress_action">Sıkıştır</string>
+    <string name="squeezer_compress_all_action">Tümünü sıkıştır</string>
+    <string name="squeezer_preview_dialog_title">Sıkıştırmayı onayla</string>
+    <string name="squeezer_preview_total_size">Toplam boyut</string>
+    <string name="squeezer_preview_estimated_savings">Tahmini kazanç</string>
+    <string name="squeezer_history_title">Sıkıştırma geçmişi</string>
+    <plurals name="squeezer_history_summary">
+        <item quantity="one">%1$d öğe (%2$s)</item>
+        <item quantity="other">%1$d öğe (%2$s)</item>
+    </plurals>
+    <string name="squeezer_history_empty">Sıkıştırma geçmişi yok</string>
+    <string name="squeezer_history_clear_title">Sıkıştırma geçmişini temizle</string>
+    <string name="squeezer_history_clear_message">Bu, önceden sıkıştırılmış dosyaların yeniden sıkıştırılmasına izin verir. Dosyaların kendisi etkilenmez.</string>
+    <string name="squeezer_onboarding_original_label">Orijinal</string>
+    <string name="squeezer_onboarding_compressed_label">Sıkıştırma sonrası</string>
+    <string name="squeezer_onboarding_video_original_label">Video karesi</string>
+    <string name="squeezer_onboarding_video_compressed_label">Önizleme (yaklaşık)</string>
+    <string name="squeezer_onboarding_video_quality_disclaimer">Gerçek video kalitesi farklı olabilir</string>
+    <string name="squeezer_compare_action">Karşılaştırmayı gör</string>
+    <string name="squeezer_no_example_found">Seçilen yollarda resim bulunamadı.</string>
+    <string name="squeezer_result_empty_message">Sıkıştırılabilir medya bulunamadı.</string>
+    <string name="squeezer_result_empty_protected">Sıkıştırılacak bir şey yok. Atlanan: %s. Dahil etmek için ayarlardan ilgili seçeneği açın.</string>
+    <plurals name="squeezer_result_empty_x_lossy_aux">
+        <item quantity="one">%d HDR/derinlik fotoğrafı</item>
+        <item quantity="other">%d HDR/derinlik fotoğrafı</item>
+    </plurals>
+    <plurals name="squeezer_result_empty_x_motion_photo">
+        <item quantity="one">%d Motion Photo</item>
+        <item quantity="other">%d Motion Photo</item>
+    </plurals>
+    <plurals name="squeezer_result_empty_x_oversized">
+        <item quantity="one">%d çok büyük fotoğraf</item>
+        <item quantity="other">%d çok büyük fotoğraf</item>
+    </plurals>
+    <plurals name="squeezer_setup_path_dropped_message">
+        <item quantity="one">%d konum sıkıştırma için kullanılamıyor ve kaldırıldı. Sıkıştırma, dahili depolamaya doğrudan erişim gerektirir.</item>
+        <item quantity="other">%d konum sıkıştırma için kullanılamıyor ve kaldırıldı. Sıkıştırma, dahili depolamaya doğrudan erişim gerektirir.</item>
+    </plurals>
+    <string name="squeezer_setup_explanation">Media Squeeze, depolama alanı kazanmak için resim ve videoların dosya boyutunu küçültür. Bu, kaliteyi kalıcı olarak düşürür ve geri alınamaz. Başlamadan önce ayarlarınızı dikkatle gözden geçirin.</string>
+    <string name="squeezer_setup_paths_title">Arama konumları</string>
+    <string name="squeezer_setup_paths_default">Aranacak klasörleri seçin</string>
+    <string name="squeezer_setup_quality_title">Sıkıştırma kalitesi</string>
+    <string name="squeezer_setup_age_title">En az yaş</string>
+    <string name="squeezer_setup_start_action">Taramayı başlat</string>
+    <string name="squeezer_quality_hint_very_low" formatted="false">%40\'ın altındaki kalite kullanılamaz resimler oluşturabilir.</string>
+    <string name="squeezer_quality_hint_low">Daha düşük kalite daha çok alan kazandırır ama gözle görülür bozulmalara yol açabilir.</string>
+    <string name="squeezer_quality_hint_high">Çok yüksek kalite çok az alan kazandırır.</string>
+    <string name="squeezer_quality_hint_normal">Dengeli kalite ve alan kazancı.</string>
+    <plurals name="squeezer_min_age_x_days">
+        <item quantity="one">En az %d günlük</item>
+        <item quantity="other">En az %d günlük</item>
+    </plurals>
+    <string name="squeezer_estimated_savings_percent">JPEG dosyaları için tahmini ~%d%% kazanç</string>
+
+    <string name="tour_squeezer_intro_body">Squeezer fotoğraflarınızı ve videolarınızı yeniden sıkıştırarak daha az yer kaplamalarını sağlar. Geri kazandığınız alan karşılığında biraz kaliteden ödün verirsiniz. Her öğe tahmini kazancını gösterir, böylece neye değip değmeyeceğine siz karar verirsiniz.</string>
+    <string name="tour_squeezer_compress_body">Buradan her şeyi birden sıkıştırın ya da yalnızca o öğeyi küçültmek için tek bir öğeye dokunun. Birkaç tanesini seçmek için uzun basın. Herhangi bir şey değişmeden önce her zaman bir önizleme görürsünüz.</string>
+</resources>

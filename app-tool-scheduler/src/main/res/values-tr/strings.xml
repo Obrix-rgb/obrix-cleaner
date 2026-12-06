@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scheduler_label">Zamanlayıcı</string>
+    <string name="scheduler_execution_label">Sonraki çalışma (yaklaşık)</string>
+    <string name="scheduler_execution_last_label">Son çalışma</string>
+    <string name="scheduler_settings_label">Zamanlayıcı</string>
+    <string name="scheduler_settings_summary">Zamanlayıcı ayarlarını düzenleyin.</string>
+    <string name="scheduler_new_schedule_action">Zamanlama oluştur</string>
+    <string name="scheduler_schedule_name_label">Zamanlama adı</string>
+    <string name="scheduler_schedule_toggle_enabled">Zamanlama etkin</string>
+    <string name="scheduler_schedule_toggle_disabled">Zamanlama kapalı</string>
+    <string name="scheduler_schedule_disable_to_edit_hint">Değiştirmek için zamanlamayı kapatın.</string>
+    <string name="scheduler_edit_schedule_action">Zamanlamayı düzenle</string>
+    <string name="scheduler_schedule_time_label">Yaklaşık saat</string>
+    <string name="scheduler_schedule_repeat_label">Tekrar aralığı (gün)</string>
+    <string name="scheduler_schedule_default_name">Varsayılan zamanlama</string>
+    <string name="scheduler_current_schedule_x_at_x">%1$s, yaklaşık %2$s</string>
+    <string name="scheduler_schedule_next_at_x">Planlanan: %s</string>
+    <string name="scheduler_schedule_last_at_x">Son çalışma: %s</string>
+    <plurals name="scheduler_schedule_repeat_x_days">
+        <item quantity="one">Her gün</item>
+        <item quantity="other">%d günde bir</item>
+    </plurals>
+    <string name="scheduler_inaccurate_execution_hint">Beklenen çalışma saatleri yaklaşıktır. Pil tasarrufu için zamanlamalar öne veya geriye kayabilir.</string>
+    <string name="scheduler_no_active_schedules_subtitle">Etkin zamanlama yok</string>
+    <string name="scheduler_setting_nopowersaving_title">Düşük pilde atla</string>
+    <string name="scheduler_setting_nopowersaving_summary">Cihaz güç tasarrufu modundaysa zamanlanmış çalışma atlanır.</string>
+    <string name="scheduler_setting_charging_title">Şarjda değilken atla</string>
+    <string name="scheduler_setting_charging_summary">Cihaz şarj olmuyorsa zamanlanmış çalışma atlanır.</string>
+    <string name="scheduler_setting_automation_title">Erişilebilirlik servisi</string>
+    <string name="scheduler_setting_automation_summary">Erişilebilirlik servisi kullanan işlemleri dahil et. Bu, görevler çalıştığında Obrix Cleaner\'ın ekranınızla etkileşime geçebilmesini (yani ekranın kilidinin açık olmasını) gerektirir.</string>
+    <string name="scheduler_notification_channel_label">Zamanlayıcı</string>
+    <string name="scheduler_notification_title">Zamanlanmış görev</string>
+    <string name="scheduler_notification_message">Çalışıyor: \"%s\"</string>
+    <string name="scheduler_notification_result_channel_label">Zamanlayıcı sonuçları</string>
+    <string name="scheduler_notification_result_title">Zamanlayıcı bitti</string>
+    <string name="scheduler_notification_result_success_message">Tüm zamanlanmış görevler başarıyla çalıştı.</string>
+    <string name="scheduler_notification_result_failure_message">Bazı zamanlanmış görevler başarısız oldu veya hata verdi. Elle çalıştırmayı deneyin.</string>
+    <string name="scheduler_notification_result_skipped_screen_unavailable">Atlandı, ekran kapalıydı veya kilitliydi</string>
+    <string name="scheduler_acs_screenlocked_hint_title">Uygulama temizliği atlanabilir</string>
+    <string name="scheduler_acs_screenlocked_hint_body">Uygulama temizliği erişilebilirlik servisini kullanır ve bu servis ekranın kilidinin açık olmasını gerektirir. Cihaz kilitliyken yapılan zamanlanmış çalışmalar atlanır.\n\nArka planda temizlik için ADB erişimi veya root kullanın ya da zamanlamayı cihazı kullandığınız saatlere alın.</string>
+    <string name="scheduler_acs_screenlocked_hint_systemapps_title">Sistem uygulamaları atlanabilir</string>
+    <string name="scheduler_acs_screenlocked_hint_systemapps_body">ADB erişimi arka planda önbelleklerin çoğunu temizler, ancak sistem uygulamaları erişilebilirlik servisini gerektirir ve o servis ekranın kilidinin açık olmasını ister. \"Sistem uygulamalarını dahil et\" açıkken cihaz kilitliyse bunlar atlanır.\n\n\"Sistem uygulamalarını dahil et\" seçeneğini kapatın veya zamanlamayı ekran açıkken çalıştırın.</string>
+    <string name="scheduler_commands_after_schedule_label">Zamanlama sonrası komutlar</string>
+    <string name="scheduler_commands_after_schedule_desc">Zamanlama bittiğinde çalıştırılacak Android kabuk komutları.</string>
+    <string name="scheduler_battery_optimization_hint">Arka planda çalışmayla ilgili sorun yaşıyorsanız Obrix Cleaner için pil optimizasyonunu kapatmayı düşünün.</string>
+
+    <string name="tour_scheduler_intro_body">Obrix Cleaner zamanlanmış olarak temizlik yapabilir. Bir saat ve hangi araçların çalışacağını seçin; işi arka planda yapar, uygulamayı açmanız neredeyse hiç gerekmez.</string>
+    <string name="tour_scheduler_create_body">Yeni bir zamanlama oluşturmak için buraya dokunun, ardından ne zaman çalışacağını ve hangi araçların dahil olacağını belirleyin.</string>
+</resources>

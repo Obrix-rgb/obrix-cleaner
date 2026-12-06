@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appcontrol_explanation_short">Cihazınızda kurulu uygulamalar.</string>
+    <string name="appcontrol_toggle_app_selection_action">Uygulamaları seç</string>
+    <string name="appcontrol_toggle_app_enable_action">Uygulamayı etkinleştir</string>
+    <string name="appcontrol_toggle_app_disable_action">Uygulamayı devre dışı bırak</string>
+    <string name="appcontrol_toggle_app_enable_description">Bir uygulamayı etkinleştirmek çalışmasına izin verir ve bir etkinliği varsa başlatıcıda görünmesini sağlayabilir.</string>
+    <string name="appcontrol_toggle_app_disable_description">Bir uygulamayı devre dışı bırakmak çalışmasını engeller ve menülerden gizler. Veri kaybı olmaz.</string>
+    <string name="appcontrol_appstore_open_title">Uygulama mağazasında aç</string>
+    <string name="appcontrol_appstore_open_description">Bu uygulamayı kurulduğu uygulama mağazasında aç.</string>
+    <string name="appcontrol_systemsettings_open_description">Bu uygulama için cihazınızın sistem ayarlarını aç.</string>
+    <string name="appcontrol_app_launch_title">Uygulamayı başlat</string>
+    <string name="appcontrol_app_launch_description">Bu uygulamanın ana etkinliğini başlat.</string>
+    <string name="appcontrol_app_forcestop_title">Zorla durdur</string>
+    <string name="appcontrol_app_forcestop_description">Uygulamayı durdur. Siz açana veya cihaz yeniden başlatılana kadar kendini başlatmasını engelle.</string>
+    <string name="appcontrol_app_uninstall_description">Bu uygulamayı cihazınızdan kaldır.</string>
+    <string name="appcontrol_app_exclude_add_title">Uygulamayı hariç tut</string>
+    <string name="appcontrol_app_exclude_add_description">Bu uygulamayı Obrix Cleaner içindeki diğer işlemlerden hariç tut.</string>
+    <string name="appcontrol_app_exclude_edit_title">Hariç tutmayı düzenle</string>
+    <string name="appcontrol_app_exclude_edit_description">Bu uygulama şu anda bir veya daha fazla araçtan hariç tutulmuş.</string>
+    <string name="appcontrol_tag_user">Kullanıcı</string>
+    <string name="appcontrol_tag_active">Yakın zamanda etkin</string>
+    <string name="appcontrol_tag_apk_base">APK</string>
+    <string name="appcontrol_tag_apk_bundle">Paket</string>
+    <string name="appcontrol_tag_archived">Arşivlendi</string>
+    <string name="appcontrol_tag_uninstalled">Yalnızca veri</string>
+    <string name="appcontrol_tag_not_installed">Kurulu değil</string>
+    <string name="appcontrol_tag_hidden">Gizli</string>
+    <string name="appcontrol_tag_enabled">Etkin</string>
+    <string name="appcontrol_tag_disabled">Devre dışı</string>
+    <string name="appcontrol_tag_debug">Hata ayıklama</string>
+    <string name="appcontrol_progress_enabling_package">Uygulama etkinleştiriliyor</string>
+    <string name="appcontrol_progress_disabling_package">Uygulama devre dışı bırakılıyor</string>
+    <string name="appcontrol_list_sortmode_name_label">Uygulama adı</string>
+    <string name="appcontrol_list_sortmode_updated_label">Son güncelleme</string>
+    <string name="appcontrol_list_sortmode_installed_label">İlk kurulum</string>
+    <string name="appcontrol_list_sortmode_packagename_label">Paket adı</string>
+    <string name="appcontrol_list_sortmode_size_label">Boyut</string>
+    <string name="appcontrol_list_sortmode_screentime_label">Ekran süresi</string>
+    <string name="appcontrol_list_sortmode_size_caveat_msg">Uygulama boyutları performans nedeniyle tahminidir. Daha doğru veri için StorageAnalyzer aracını kullanın.</string>
+    <string name="appcontrol_list_scan_cancelled_label">Tarama iptal edildi, hiçbir uygulama yüklenmedi.</string>
+    <string name="appcontrol_progress_uninstalling_app">Uygulama kaldırılıyor</string>
+    <plurals name="appcontrol_uninstall_result_message_x">
+        <item quantity="one">%d uygulama kaldırıldı</item>
+        <item quantity="other">%d uygulama kaldırıldı</item>
+    </plurals>
+    <string name="appcontrol_archive_action">Arşivle</string>
+    <string name="appcontrol_archive_selection_action">Uygulamaları arşivle</string>
+    <string name="appcontrol_archive_description">Uygulama verisini daha sonra geri yüklemek üzere saklayarak alan boşaltmak için arşivle.</string>
+    <string name="appcontrol_progress_archiving_app">Uygulama arşivleniyor…</string>
+    <string name="appcontrol_archive_confirmation_title">Arşivlemeyi onayla</string>
+    <plurals name="appcontrol_archive_confirmation_x">
+        <item quantity="one">%d uygulama arşivlensin mi?</item>
+        <item quantity="other">%d uygulama arşivlensin mi?</item>
+    </plurals>
+    <plurals name="appcontrol_archive_result_x">
+        <item quantity="one">%d uygulama arşivlendi</item>
+        <item quantity="other">%d uygulama arşivlendi</item>
+    </plurals>
+    <string name="appcontrol_restore_action">Geri yükle</string>
+    <string name="appcontrol_restore_selection_action">Uygulamaları geri yükle</string>
+    <string name="appcontrol_restore_description">Arşivlenmiş uygulamayı tam kurulu hâline geri yükle. Uygulama verisi korunur.</string>
+    <string name="appcontrol_progress_restoring_app">Uygulama geri yükleniyor…</string>
+    <string name="appcontrol_restore_confirmation_title">Geri yüklemeyi onayla</string>
+    <plurals name="appcontrol_restore_confirmation_x">
+        <item quantity="one">%d uygulama geri yüklensin mi?</item>
+        <item quantity="other">%d uygulama geri yüklensin mi?</item>
+    </plurals>
+    <plurals name="appcontrol_restore_result_x">
+        <item quantity="one">%d uygulama geri yüklendi</item>
+        <item quantity="other">%d uygulama geri yüklendi</item>
+    </plurals>
+    <string name="appcontrol_app_sizes_title">Uygulama boyutu</string>
+    <string name="appcontrol_app_sizes_apk_label">Uygulama</string>
+    <string name="appcontrol_app_sizes_data_label">Veri</string>
+    <string name="appcontrol_app_sizes_cache_label">Önbellek</string>
+    <string name="appcontrol_toggle_confirmation_title">İşlemi onayla</string>
+    <plurals name="appcontrol_toggle_confirmation_message_x">
+        <item quantity="one">%d uygulamanın etkin/devre dışı durumu değiştirilsin mi?</item>
+        <item quantity="other">%d uygulamanın etkin/devre dışı durumu değiştirilsin mi?</item>
+    </plurals>
+    <plurals name="appcontrol_toggle_result_message_x">
+        <item quantity="one">%d uygulama değiştirildi</item>
+        <item quantity="other">%d uygulama değiştirildi</item>
+    </plurals>
+    <plurals name="appcontrol_toggle_result_skipped_x">
+        <item quantity="one">%d uygulama etkinleştirilemiyor veya devre dışı bırakılamıyor</item>
+        <item quantity="other">%d uygulama etkinleştirilemiyor veya devre dışı bırakılamıyor</item>
+    </plurals>
+    <string name="appcontrol_settings_module_sizing_enabled_label">Boyutları belirle</string>
+    <string name="appcontrol_settings_module_sizing_enabled_description">Her uygulamanın boyutu için kaba bir tahmin al.</string>
+    <string name="appcontrol_settings_module_activity_enabled_label">Etkinliği belirle</string>
+    <string name="appcontrol_settings_module_activity_enabled_description">Bir uygulamanın etkin olup olmadığını (veya yakın zamanda olup olmadığını) öğren.</string>
+    <string name="appcontrol_export_app_selection_action">Uygulamaları dışa aktar</string>
+    <string name="appcontrol_export_title">Uygulamayı dışa aktar</string>
+    <string name="appcontrol_export_description">Bu uygulamanın kurulum dosyalarını kaydet. Uygulama verisi dahil değildir.</string>
+    <plurals name="appcontrol_export_result_message_x">
+        <item quantity="one">%d uygulama dışa aktarıldı</item>
+        <item quantity="other">%d uygulama dışa aktarıldı</item>
+    </plurals>
+    <string name="appcontrol_progress_exporting_x">%s dışa aktarılıyor</string>
+    <string name="appcontrol_share_list_action">Listeyi paylaş</string>
+    <string name="appcontrol_share_list_title">Uygulamalarım</string>
+    <string name="appcontrol_share_list_footer">Obrix Cleaner ile paylaşıldı</string>
+    <string name="appcontrol_force_stop_selection_action">Uygulamaları zorla durdur</string>
+    <string name="appcontrol_force_stop_action">Zorla durdur</string>
+    <string name="appcontrol_force_stop_confirm_title">Zorla durdurmayı onayla</string>
+    <plurals name="appcontrol_force_stop_confirmation_message_x">
+        <item quantity="one">%d uygulama zorla durdurulsun mu?</item>
+        <item quantity="other">%d uygulama zorla durdurulsun mu?</item>
+    </plurals>
+    <plurals name="appcontrol_force_stop_result_message_x">
+        <item quantity="one">%d uygulama durduruldu</item>
+        <item quantity="other">%d uygulama durduruldu</item>
+    </plurals>
+    <string name="appcontrol_automation_title">AppControl otomasyonu</string>
+    <string name="appcontrol_automation_subtitle_force_stopping">Zorla durduruluyor…</string>
+    <string name="appcontrol_automation_progress_find_force_stop">\"Zorla durdur\" düğmesi aranıyor (anahtar sözcükler: %s)</string>
+    <string name="appcontrol_automation_subtitle_archiving">Arşivleniyor…</string>
+    <string name="appcontrol_automation_progress_find_archive">\"Arşivle\" düğmesi aranıyor (anahtar sözcükler: %s)</string>
+    <string name="appcontrol_automation_subtitle_restoring">Geri yükleniyor…</string>
+    <string name="appcontrol_automation_progress_find_restore">\"Geri yükle\" düğmesi aranıyor (anahtar sözcükler: %s)</string>
+    <string name="appcontrol_item_screentime_x_since_y_label">Ekran süresi: %2$s tarihinden beri %1$s</string>
+    <string name="appcontrol_item_lastupdate_x_label">Son güncelleme: %s</string>
+    <string name="appcontrol_item_installedat_x_label">Kurulum tarihi: %s</string>
+    <string name="appcontrol_apk_hash_label">SHA-256 (temel APK)</string>
+    <string name="appcontrol_apk_hash_loading_label">Hesaplanıyor…</string>
+    <string name="appcontrol_apk_hash_unavailable_label">Kullanılamıyor</string>
+    <string name="appcontrol_apk_hash_split_description">Bu uygulama birkaç APK dosyası olarak kurulu. Yalnızca temel APK\'nın karması alınıyor.</string>
+    <string name="appcontrol_apk_hash_copied_message">SHA-256 panoya kopyalandı</string>
+    <string name="shortcut_appcontrol_short">Uygulama Denetimi</string>
+    <string name="shortcut_appcontrol_long">Kurulu uygulamaları yönet</string>
+    <string name="tour_appcontrol_search_body">Bir uygulamayı adıyla arayın. Çok sayıda uygulama kurulu cihazlarda kullanışlıdır.</string>
+    <string name="tour_appcontrol_filter_body">Listeyi kullanıcı/sistem uygulamaları, etkinlik durumu, son etkinlik ve daha fazlasına göre daraltın. Etkin filtreler burada etiket olarak görünür.</string>
+    <string name="tour_appcontrol_sort_body">Uygulamaları ada, kurulum tarihine, son güncellemeye, boyuta veya ekran süresine göre sıralayın. Yönü çevirmek için aynı seçeneğe tekrar dokunun.</string>
+    <string name="tour_appcontrol_app_row_body">Ayrıntılarına ve kullanılabilir işlemlerine ulaşmak için bir uygulamaya dokunun. Seçim başlatmak ve toplu işlemleri kullanmak için uzun basın.</string>
+    <string name="appcontrol_archive_unavailable_title">Bu uygulama arşivlenemiyor</string>
+    <string name="appcontrol_archive_unavailable_body">Bu uygulamanın sistem ayarlarındaki Arşivle düğmesi devre dışı, bu yüzden Android uygulamayı arşivlemez.</string>
+    <string name="appcontrol_restore_unavailable_title">Bu uygulama geri yüklenemiyor</string>
+    <string name="appcontrol_restore_unavailable_body">Bu uygulamanın sistem ayarlarındaki Geri yükle düğmesi devre dışı, bu yüzden Android uygulamayı şu anda geri yüklemez.</string>
+</resources>

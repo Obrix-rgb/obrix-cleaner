@@ -59,7 +59,8 @@ class FossUpdateChecker @Inject constructor(
         val update = release?.let { rel ->
             Update(
                 channel = channel,
-                versionName = rel.tagName,
+                // "build-12" reads better as "build 12" in the update card.
+                versionName = rel.tagName.replace(Regex("(?i)^build[-_ ]?"), "build "),
                 changelogLink = rel.htmlUrl,
                 downloadLink = rel.assets.singleOrNull { it.name.endsWith(".apk") }?.downloadUrl,
             )
@@ -119,9 +120,9 @@ class FossUpdateChecker @Inject constructor(
     }
 
     override suspend fun isCheckSupported(): Boolean {
-        // This fork is distributed as a manually installed APK; there is no update channel to
-        // point users at, so the update check UI stays hidden.
-        return false
+        // Obrix Cleaner releases are published in this repository, so the in-app update check is
+        // meaningful again: it compares "build-N" tags and links straight to the release page.
+        return true
     }
 
     data class Update(

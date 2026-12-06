@@ -53,6 +53,7 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew :app:assembleFossRelease \
+            -PobrixBuild=${{ github.run_number }} \
             -x lint -x lintVitalFossRelease -x test \
             --no-daemon --console=plain
 

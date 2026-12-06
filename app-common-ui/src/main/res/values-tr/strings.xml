@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_select_paths_title">Yol seç</string>
+    <string name="picker_selected_paths_title">Seçilen yollar</string>
+    <string name="picker_unsaved_confirmation_message">Değişikliklerden vazgeçilsin mi?</string>
+    <plurals name="picker_selected_paths_subtitle">
+        <item quantity="one">%d yol seçildi</item>
+        <item quantity="other">%d yol seçildi</item>
+    </plurals>
+    <string name="picker_home_action">Veri alanları</string>
+    <string name="picker_select_hint">Seçmek için bir öğeye uzun basın</string>
+
+    <string name="tour_action_next">İleri</string>
+    <string name="tour_action_previous">Geri</string>
+    <string name="tour_action_cancel">Atla</string>
+    <string name="tour_confirm_title">Tanıtım atlansın mı?</string>
+    <string name="tour_confirm_message">Tanıtımları dilediğiniz zaman Ayarlar\'dan yeniden açabilirsiniz.</string>
+    <string name="tour_confirm_continue">Tanıtıma devam et</string>
+    <string name="tour_confirm_dont_show_this_tour">Bu tanıtımı gösterme</string>
+    <string name="tour_confirm_disable_all">Tüm tanıtımları kapat</string>
+    <string name="navigation_unknown_destination_title">Ekran kullanılamıyor</string>
+    <string name="navigation_unknown_destination_message">Bu ekran açılamadı.</string>
+</resources>

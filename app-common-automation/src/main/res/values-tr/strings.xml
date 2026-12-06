@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="automation_accessibility_service_description">Özel erişilebilirlik gereksinimi olan kullanıcılar bu servisi etkinleştirerek Obrix Cleaner\'ın, aksi hâlde zahmetli elle etkileşim gerektirecek görevleri (ör. önbellek silme) otomatikleştirmesine izin verebilir.\n\nÖrnek: Obrix Cleaner\'a birden çok uygulamayı durdurmasını söylerseniz, Obrix Cleaner bu servisi kullanarak her uygulamanın ayarlar ekranını açar, \'Zorla durdur\' düğmesini bulur ve dokunur.\n\nObrix Cleaner bu servisi kullanırken bunu her zaman belirgin şekilde gösterir ve kullanıcının etkileşimi anında iptal edebileceği kolay bir yol sunar.\n\nÖnceden kullanıcı onayı olmadan hiçbir işlem yapılmaz. Bu servis istenildiği zaman olumsuz bir etki olmadan kapatılabilir.</string>
+    <string name="automation_screenoverlay_explanation">Obrix Cleaner cihazınızla etkileşime geçiyor. Bu sırada ekranı kullanmanız mümkün değil. İşlem bitene kadar bekleyin veya iptal edin.</string>
+    <string name="automation_screenoverlay_explanation_tv">Obrix Cleaner cihazınızla etkileşime geçiyor. Bu sırada ekranı kullanmanız mümkün değil. İşlem bitene kadar bekleyin veya iptal etmek için Ana ekran düğmesine basın.</string>
+    <string name="automation_screenoverlay_explanation_nocancel">Obrix Cleaner cihazınızla etkileşime geçiyor. Bu sırada ekranı kullanmanız mümkün değil. İşlem bitene kadar bekleyin.</string>
+    <string name="automation_active_title">Obrix Cleaner çalışıyor</string>
+    <string name="automation_error_no_consent_title">Otomasyon hatası</string>
+    <string name="automation_error_no_consent_body">Erişilebilirlik servisi ayarlanmamış. Kurulumu tamamlayıp izin verin.</string>
+    <string name="automation_error_not_enabled_title">Servis etkin değil</string>
+    <string name="automation_error_not_enabled_body">Erişilebilirlik servisi kapalı. Yeniden açın.</string>
+    <string name="automation_error_not_running_title">Servis çalışmıyor</string>
+    <string name="automation_error_not_running_body">Erişilebilirlik servisi çalışmıyor. Cihazı yeniden başlatmayı deneyin.</string>
+    <string name="automation_error_screen_unavailable_title">Ekran kullanılamıyor</string>
+    <string name="automation_error_screen_unavailable_body">Ekran kullanılamaz hâle geldiği için (ör. ekran kapalı veya kilit ekranı açık) işlem durduruldu.</string>
+    <string name="automation_error_compatibility_title">Otomasyon uyumluluğu</string>
+    <string name="automation_error_compatibility_body">Obrix Cleaner ekran düzenini çözemedi. Bu durum tekrarlanırsa diliniz veya kurulumunuz tam olarak desteklenmiyor olabilir. Güncellemeleri kontrol edin.</string>
+    <string name="automation_error_compatibility_adb_hint">ADB erişimi kurulduğunda Obrix Cleaner bunların çoğunu erişilebilirlik servisi olmadan yapabilir.</string>
+    <string name="automation_error_timeout_title">Otomasyon zaman aşımı</string>
+    <string name="automation_error_timeout_body">Obrix Cleaner tüm adımları zaman sınırı içinde tamamlayamadı. Bu durum tekrarlanırsa uygulamanın cihazınıza göre ayarlanması gerekebilir. Güncellemeleri kontrol edin.</string>
+    <string name="automation_error_overlay_title">Otomasyon katmanı</string>
+    <string name="automation_error_overlay_body">Obrix Cleaner otomasyon katmanını gösteremedi. İzinleri kontrol edip cihazı yeniden başlatmayı deneyin.</string>
+    <string name="automation_error_scheduler_title">Zamanlanmış otomasyon başarısız</string>
+    <string name="automation_error_scheduler_body">Zamanlanmış bir görev erişilebilirlik servisini kullanmaya çalıştı ama servis kullanılamıyordu. Buna ihtiyacınız yoksa zamanlayıcı ayarlarındaki \"Erişilebilirlik servisi\" seçeneğini kapatın.</string>
+    <string name="automation_error_no_settings_title">Ayarlar ekranı kullanılamıyor</string>
+    <string name="automation_error_no_settings_body">Bu sistem uygulamasının ayarlar ekranı yok. Erişilebilirlik servisiyle önbellek temizlemek mümkün değil. Önbellek temizliğini hızlandırmak için bu uygulamayı hariç tutun.</string>
+    <string name="automation_error_disabled_app_title">Uygulama devre dışı</string>
+    <string name="automation_error_disabled_app_body">Cihazınız devre dışı uygulamaların ayarlar ekranını açmaz, bu yüzden önbellek erişilebilirlik servisiyle temizlenemez. Uygulamayı etkinleştirin ya da root veya ADB erişimi kullanın.</string>
+    <string name="automation_error_interference_title">Ayarlar ekranı engellendi</string>
+    <string name="automation_error_interference_body">Başka bir uygulama (%1$s) sistem ayarları ekranını engelliyor, bu yüzden Obrix Cleaner devam edemiyor. O uygulamanın sistem ayarları için uygulama kilidini veya ekran korumasını kapatın, sonra tekrar deneyin.</string>
+    <string name="automation_loading">Erişilebilirlik servisiyle otomasyon hazırlanıyor</string>
+    <string name="automation_progress_find_ok_confirmation">Önceki işlem onaylanmaya çalışılıyor (anahtar sözcükler: %s)</string>
+</resources>

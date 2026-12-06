@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name_upgrade_postfix" translatable="false"></string>
+    <string name="setup_shizuku_install_manager_label" translatable="false">Porter</string>
     <string name="upgrades_dashcard_title">Bu derleme hakkında</string>
     <string name="upgrades_dashcard_body">Obrix Cleaner sürüm ve derleme bilgileri.</string>
     <string name="upgrades_dashcard_upgrade_action">Aç</string>

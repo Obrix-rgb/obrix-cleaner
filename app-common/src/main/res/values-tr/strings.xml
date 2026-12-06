@@ -108,7 +108,7 @@
     <string name="general_toggle_layout_mode">Görünüm modunu değiştir</string>
 
     <string name="general_delete_confirmation_title">Silmeyi onayla</string>
-    <string name="general_delete_confirmation_message_x">\"%s\" silinsin mi?</string>
+    <string name="general_delete_confirmation_message_x">"%s" silinsin mi?</string>
     <plurals name="general_delete_confirmation_message_selected_x_items">
         <item quantity="one">%d seçili öğe silinsin mi?</item>
         <item quantity="other">%d seçili öğe silinsin mi?</item>
@@ -227,6 +227,7 @@
     <string name="settings_category_risklevel">Risk düzeyi</string>
     <string name="settings_category_filter">Filtre</string>
     <string name="appcontrol_systemsettings_open_title">Ayarları göster</string>
+    <string name="ui_theme_color_obrix_label">İndigo</string>
     <string name="ui_theme_color_sunset_label">Gün batımı</string>
     <string name="ui_theme_color_amoled_label">AMOLED</string>
 

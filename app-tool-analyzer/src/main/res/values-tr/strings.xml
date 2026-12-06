@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="analyzer_explanation_short">Cihazınızda neyin yer kapladığını görün.</string>
+    <string name="analyzer_progress_scanning_device">Depolama aygıtları aranıyor</string>
+    <string name="analyzer_progress_scanning_storage">Depolama taranıyor</string>
+    <string name="analyzer_progress_scanning_apps">Uygulamalar taranıyor</string>
+    <string name="analyzer_progress_scanning_userfiles">Kullanıcı dosyaları aranıyor</string>
+    <string name="analyzer_progress_scanning_system">Sistem verileri taranıyor</string>
+    <string name="analyzer_device_storage_title">Cihaz depolaması</string>
+    <plurals name="analyzer_space_available">
+        <item quantity="one">%s boş</item>
+        <item quantity="other">%s boş</item>
+    </plurals>
+    <plurals name="analyzer_space_used">
+        <item quantity="one">%s kullanılıyor</item>
+        <item quantity="other">%s kullanılıyor</item>
+    </plurals>
+    <string name="analyzer_content_access_opaque">Doğrudan erişim yok</string>
+    <string name="analyzer_content_create_swiper_session_action">Swiper oturumu oluştur</string>
+    <string name="analyzer_content_open_externally_action">Dosya yöneticisinde aç</string>
+    <plurals name="analyzer_content_swiper_session_created_x_items">
+        <item quantity="one">%d öğeyle Swiper oturumu oluşturuldu</item>
+        <item quantity="other">%d öğeyle Swiper oturumu oluşturuldu</item>
+    </plurals>
+    <string name="analyzer_storage_type_primary_title">Birincil depolama</string>
+    <string name="analyzer_storage_type_primary_description">Cihazınızın birincil depolaması. Dahili SD kartı, uygulamalar için özel depolamayı ve sistem verilerini içerir.</string>
+    <string name="analyzer_storage_type_secondary_title">İkincil depolama</string>
+    <string name="analyzer_storage_type_secondary_description">İkincil depolama, genellikle çıkarılabilir bir SD kart. Medya dosyalarını ve destekleyen uygulamaların verilerini içerir.</string>
+    <string name="analyzer_storage_type_tertiary_title">Taşınabilir depolama</string>
+    <string name="analyzer_storage_type_tertiary_description">Taşınabilir depolama; örneğin USB bağlantı noktanıza takılmış bir bellek.</string>
+    <string name="analyzer_storage_identifier_internal">Dahili depolama</string>
+    <string name="analyzer_storage_content_title">Depolama içeriği</string>
+    <string name="analyzer_storage_content_type_app_label">Uygulamalar</string>
+    <string name="analyzer_storage_content_type_app_description">Kurulu uygulamaların ve verilerinin kapladığı alan (yani uygulama dosyaları, veriler ve önbellekler).</string>
+    <string name="analyzer_storage_content_type_app_setup_incomplete_hint">İzinler eksik</string>
+    <string name="analyzer_storage_content_type_media_label">Kullanıcı dosyaları</string>
+    <string name="analyzer_storage_content_type_media_description">Çekilen fotoğraflar, kaydedilen videolar veya indirilen veriler. Belirli bir uygulamaya ait olmayan her türlü veri.</string>
+    <string name="analyzer_storage_content_type_system_label">Sistem verileri</string>
+    <string name="analyzer_storage_content_type_system_description">Sistem uygulamaları ve sistem verileri. Cihazda birden çok kullanıcı hesabı varsa diğer kullanıcıların uygulama ve verileri.</string>
+    <string name="analyzer_storage_content_type_system_otherusers_hint">Diğer kullanıcılar tam olarak ölçülemedi, bu toplam onların depolamasının bir kısmını içerebilir.</string>
+    <string name="analyzer_storage_content_type_system_other_label">Diğer</string>
+    <string name="analyzer_storage_content_type_system_info">Uygulamalar veya Kullanıcı dosyaları kategorilerine girmeyen dosyalar. Yalnızca göz atma; silme desteklenmiyor. Erişim kısıtları nedeniyle bazı alanlar eksik olabilir.</string>
+    <string name="analyzer_storage_content_type_media_readonly_info">Dosyalar şu anda onlara sahip uygulamalarla eşleştirilemiyor. Boyutlar yalnızca bilgi amaçlı gösteriliyor; silme, filtreler ve Swiper kapalı.</string>
+    <string name="analyzer_storage_content_type_system_other_desc">Obrix Cleaner\'ın erişemediği veya sınıflandıramadığı sistem dosyaları ve diğer veriler. İşletim sistemi bazı alanların içeriğini listeleme kısıtı getirir.</string>
+    <string name="analyzer_storage_content_type_otherusers_label">Diğer kullanıcılar</string>
+    <string name="analyzer_storage_content_type_otherusers_description">Bu cihazda başka kullanıcılara veya iş profillerine ait uygulamalar ve dosyalar.</string>
+    <string name="analyzer_storage_content_type_otherusers_user_partial">Yalnızca uygulama verileri; bu kullanıcının paylaşılan dosyaları dahil değil.</string>
+    <string name="analyzer_storage_content_type_otherusers_user_unknown">Boyut yok, bu kullanıcının depolaması okunamıyor.</string>
+    <string name="analyzer_storage_content_type_otherusers_info">Bu cihazdaki başka bir kullanıcının depolaması. Yalnızca göz atma, silme desteklenmiyor.</string>
+    <string name="analyzer_storage_content_app_code_label">Uygulama kodu</string>
+    <string name="analyzer_storage_content_app_code_description">Uygulama dosyaları, kitaplıklar ve kaynaklar. Bu alan uygulamayı kaldırarak veya arşivleyerek boşaltılabilir (daha yeni Android sürümlerinde).</string>
+    <string name="analyzer_storage_content_app_data_label">Uygulama verisi</string>
+    <string name="analyzer_storage_content_app_data_description">Veriler, ayarlar ve önbellekler.</string>
+    <string name="analyzer_storage_content_app_media_label">Uygulama medyası</string>
+    <string name="analyzer_storage_content_app_media_description">Bu uygulamanın medya dosyaları; örneğin alınan WhatsApp fotoğrafları.</string>
+    <string name="analyzer_storage_content_app_extra_label">Ek uygulama dosyaları</string>
+    <string name="analyzer_storage_content_app_extra_description">Bu uygulamanın varsayılan yolların dışına koyduğu ek veriler; örneğin fotoğraflar veya indirmeler.</string>
+    <string name="analyzer_app_details_app_occupies_x_on_y">Bu uygulama \"%2$s\" üzerinde %1$s yer kaplıyor.</string>
+    <string name="analyzer_app_details_app_is_archived">Bu uygulama arşivlendi.</string>
+    <string name="analyzer_storage_trend_delta_in_7d">7 günde %s</string>
+    <plurals name="analyzer_storage_forecast_days">
+        <item quantity="one">Bu hızla yaklaşık %d günlük alan kaldı</item>
+        <item quantity="other">Bu hızla yaklaşık %d günlük alan kaldı</item>
+    </plurals>
+
+    <string name="analyzer_settings_storage_category_label">Depolama</string>
+    <string name="analyzer_settings_lowstorage_title">Düşük depolama eşiği</string>
+    <string name="analyzer_settings_lowstorage_desc">Boş alan bunun altına düştüğünde Obrix Cleaner depolamayı bitmek üzere sayar.</string>
+    <string name="analyzer_settings_lowstorage_value_auto">Otomatik (şu an %1$s)</string>
+    <string name="analyzer_settings_lowstorage_value_auto_unknown">Otomatik</string>
+    <string name="analyzer_settings_lowstorage_automatic_action">Otomatik</string>
+    <string name="analyzer_settings_lowspace_notification_title">Düşük alan uyarısı</string>
+    <string name="analyzer_settings_lowspace_notification_desc">Depolamanız dolmadan önce bildirim alın.</string>
+
+    <string name="analyzer_lowspace_hint_title">Alan sıkıntısıyla asla yakalanmayın</string>
+    <string name="analyzer_lowspace_hint_body">Depolamanız dolmadan önce uyarı alın, böylece hâlâ çalışma alanı varken temizlik yapabilirsiniz.</string>
+
+    <string name="tour_analyzer_intro_body">Depolamanızı gerçekte neyin doldurduğunu görün. Analyzer, alanınızın nereye gittiğini haritalar. Bu kartların her biri cihazınızdaki bir depolama birimidir.</string>
+    <string name="tour_analyzer_storage_body">Bir depolamayı açarak uygulamalara, medyaya ve dosyalara ayırın, sonra en büyük sorumlulara ulaşmak için dokunmaya devam edin.</string>
+</resources>
