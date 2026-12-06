@@ -2,7 +2,7 @@
 <resources>
     <string name="exclusion_manager_title">Hariç tutma yöneticisi</string>
     <string name="exclusion_manager_desc">Dosya ve uygulama hariç tutmalarını yönetin.</string>
-    <string name="exclusion_explanation_body1">Dosyaları ve uygulamaları Obrix Cleaner araçlarından korumak için hariç tutun; ya da ilgisiz öğeleri atlayıp işlemleri hızlandırın.</string>
+    <string name="exclusion_explanation_body1">Dosyaları ve uygulamaları Obrix Cleaner\'araçlarından korumak için hariç tutun; ya da ilgisiz öğeleri atlayıp işlemleri hızlandırın.</string>
     <string name="exclusion_add_new_hint">Henüz hariç tutma yok. Oluşturmak için + düğmesini kullanın veya herhangi bir aracın sonuçlarından öğe hariç tutun.</string>
     <string name="exclusion_create_action">Hariç tutma oluştur</string>
     <string name="exclusion_edit_action">Hariç tutmayı düzenle</string>

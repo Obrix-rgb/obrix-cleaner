@@ -57,8 +57,8 @@
     <string name="swiper_discard_session_confirmation_title">Oturumdan vazgeçilsin mi?</string>
     <string name="swiper_discard_session_confirmation_message">Tüm kararlar kaybolacak. Emin misiniz?</string>
     <plurals name="swiper_dashcard_session_context">
-        <item quantity="one">%1$d gün önceki oturuma devam et (%%%2$d tamamlandı)</item>
-        <item quantity="other">%1$d gün önceki oturuma devam et (%%%2$d tamamlandı)</item>
+        <item quantity="one">%1$d gün önceki oturuma devam et (%2$d%% tamamlandı)</item>
+        <item quantity="other">%1$d gün önceki oturuma devam et (%2$d%% tamamlandı)</item>
     </plurals>
     <plurals name="swiper_dashcard_x_sessions">
         <item quantity="one">%d oturum</item>

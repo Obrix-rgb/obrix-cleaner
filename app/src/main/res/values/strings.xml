@@ -27,18 +27,18 @@
          will not free any of it. %1$s is the locked size, e.g. "3.7 GB" -->
     <string name="dashboard_hero_locked_headline">%1$s found</string>
     <plurals name="dashboard_hero_locked_x_items">
-        <item quantity="one">%d item needs Obrix Cleaner Pro</item>
-        <item quantity="other">%d items need Obrix Cleaner Pro</item>
+        <item quantity="one">%d item needs extra access</item>
+        <item quantity="other">%d items need extra access</item>
     </plurals>
     <!-- Tappable line on the hero card, routing to the upgrade screen -->
-    <string name="dashboard_hero_locked_hint">Tap to unlock with Obrix Cleaner Pro.</string>
+    <string name="dashboard_hero_locked_hint">Tap for details on the required access.</string>
     <!-- Caption of the nested block that collects Pro-gated findings sitting next to findings the
          user can already free. "More" is load-bearing: it is on top of what the card's headline
          already promises. Deliberately carries no size - the block's chips sit directly below it and
          there is usually only one, so a total here would just print the same figure twice. -->
-    <string name="dashboard_hero_locked_block_caption">More can be freed with Obrix Cleaner Pro</string>
+    <string name="dashboard_hero_locked_block_caption">More can be freed with extra access</string>
     <!-- Accessibility name for the bar's collapsed summary chip when the space it shows needs Pro -->
-    <string name="dashboard_hero_locked_chip_description">Needs Obrix Cleaner Pro</string>
+    <string name="dashboard_hero_locked_chip_description">Needs extra access</string>
     <!-- Accessibility descriptions for the hero card's relative timestamp; %1$s is e.g. "5 min. ago" -->
     <string name="dashboard_hero_scanned_timestamp_description">Scanned %1$s</string>
     <string name="dashboard_hero_freed_timestamp_description">Freed %1$s</string>

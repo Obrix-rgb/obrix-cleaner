@@ -44,7 +44,7 @@ object BuildConfigWrap {
     val VERSION_NAME: String = getBuildConfigValue("VERSION_NAME") as String
 
     /** Build counter of the release pipeline (0 for local/IDE builds). */
-    val BUILD_NUMBER: Int = (getBuildConfigValue("BUILD_NUMBER") as String).toIntOrNull() ?: 0
+    val BUILD_NUMBER: Int = (getBuildConfigValue("BUILD_NUMBER") as? String)?.toIntOrNull() ?: 0
     val GIT_SHA: String = getBuildConfigValue("GITSHA") as String
 
     val VERSION_DESCRIPTION: String = "v$VERSION_NAME ($VERSION_CODE) ~ $GIT_SHA/$FLAVOR/$BUILD_TYPE"

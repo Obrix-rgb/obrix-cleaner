@@ -198,7 +198,7 @@
     <string name="general_error_ipc_deadobject_title">Servis bağlantısı koptu</string>
     <string name="general_error_ipc_deadobject_description">Kritik bir servise (ör. Magisk, Porter, Shizuku veya benzeri sistem servisleri) olan bağlantı beklenmedik şekilde koptu. Lütfen cihazınızı yeniden başlatın. Sorun sürerse güncellemeleri kontrol edin.</string>
     <string name="general_error_upgrade_required_title">Yükseltme gerekiyor</string>
-    <string name="general_error_upgrade_required_description">Bu özellik Obrix Cleaner da kullanılamıyor. Bu derlemede tüm özellikler açık olmalıydı; lütfen sorunu bildirin.</string>
+    <string name="general_error_upgrade_required_description">Bu özellik Obrix Cleaner\'da kullanılamıyor. Bu derlemede tüm özellikler açık olmalıydı; lütfen sorunu bildirin.</string>
 
     <string name="general_user_label_owner">Sahip</string>
     <string name="general_user_label_system">Sistem</string>
@@ -237,7 +237,7 @@
 
     <string name="backup_restore_error_invalid_title">Geçersiz yedek dosyası</string>
     <string name="backup_restore_error_invalid_body">Bu dosya geçerli bir Obrix Cleaner yedeği değil veya bozuk.</string>
-    <string name="backup_restore_error_version_body">Bu yedek, Obrix Cleaner ın daha yeni bir sürümüyle oluşturulmuş. Lütfen uygulamayı güncelleyip tekrar deneyin.</string>
+    <string name="backup_restore_error_version_body">Bu yedek, Obrix Cleaner\'ın daha yeni bir sürümüyle oluşturulmuş. Lütfen uygulamayı güncelleyip tekrar deneyin.</string>
     <string name="backup_restore_error_restore_failed_title">Geri yükleme başarısız</string>
     <string name="backup_restore_error_restore_failed_body">Şu bölümler geri yüklenemedi: %1$s. Önceki yapılandırmanız kaydedildi ve geri getirilebilir.</string>
     <string name="backup_restore_error_safety_title">Geri yükleme başlatılmadı</string>

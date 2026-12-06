@@ -14,7 +14,7 @@
     <string name="upgrade_screen_why_body">• Uygulama önbelleği ve çöp temizliği\n• Kopya dosya silme\n• Fotoğraf ve video sıkıştırma\n• Kaydırarak eski dosya ayıklama\n• Widget ile tek dokunuşta temizlik\n• Zamanlanmış temizlik\n• Özel filtreler ve kurallar\n• Depolama eğilimleri ve geçmiş\n• Yedekleme ve geri yükleme</string>
     <string name="upgrade_screen_sponsor_action">Proje sayfasını aç</string>
     <string name="upgrade_screen_sponsor_action_hint">Kaynak kodu, sürümler ve hata bildirimi depoda bulunur.</string>
-    <string name="upgrade_screen_thanks_toast">Obrix Cleaner ı kullandığınız için teşekkürler</string>
+    <string name="upgrade_screen_thanks_toast">Obrix Cleaner\'ı kullandığınız için teşekkürler</string>
     <string name="upgrade_screen_sponsor_return_too_quick">Hemen mi döndünüz? Her şey zaten açık.</string>
 
     <string name="upgrade_screen_status_free_title">Tüm özellikler açık</string>
